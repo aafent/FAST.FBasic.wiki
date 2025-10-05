@@ -12,8 +12,8 @@ Technical documentation is the blueprint for understanding and utilizing any com
 
 - [Install the Open Source project and use it](Installation)
 - [What FBASIC is and what it is not](What-is-and-what-is-not)  
-- [How to add new statements]()
-- [How to run the interpreter]()
+- [How to add new statements](Extending-the-language)
+- [How to use the interpreter](Use-the-interpreter)
 
 ### Programming Reference
 FBASIC is an adaptive and extensible programming language interpreter.
