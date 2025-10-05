@@ -20,7 +20,7 @@ FBASIC is an adaptive and extensible programming language interpreter.
 
 - [FBasic Programming Language Manual ](Language-Reference-Manual "FBasic Programming Language Manual ")
 - [Events triggring and interacting with your code](Language-Reference-Events)
-- [Code Example - A](ExamplesA)
+- [FBasic Programs (Code) Example - A](Examples-A1)
 
 ------------
 <sup>
