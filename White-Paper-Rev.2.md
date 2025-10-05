@@ -1,4 +1,4 @@
-# White Paper <sub>(Version 2)</sub>
+# White Paper - Version 2
 
 ## Adaptive Decision Engine Platform: Visual, Extensible, and Scalable Business Logic for the Modern Enterprise
 
@@ -115,4 +115,4 @@ Looking ahead, the integration of AI-assisted logic design, semantic conflict de
 ***
 
 
-*For further information, technical previews, or partnership opportunities, please contact me.*
+<sub>*For further information, technical previews, or partnership opportunities, please contact me.*</sub>
