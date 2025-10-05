@@ -12,12 +12,17 @@ In today’s rapidly evolving digital landscape, enterprises are confronted with
 - Read the initial [White Paper](White-Paper) and the revised [White Paper v2](White-Paper-Rev.2)
 
 ### Technical Documents 
-FBASIC is an adaptive and extensible programming language interpreter.
+Technical documentation is the blueprint for understanding and utilizing any complex system, and a programming language is no exception. This chapter serves as your guide to exploring FBASIC beyond its basic syntax. We'll delve into technical articles designed to illuminate the language's nuances and advanced features.   Our primary focus is on how FBASIC can be effectively embedded into diverse applications. Mastering this aspect is crucial for developers seeking to leverage FBASIC's power for specialized, integrated functionality. Prepare to enhance your programming toolkit with a comprehensive understanding of FBASIC's deeper capabilities and practical application within larger systems.
 
 - [What FBASIC is and what it is not]()  
+- [How to add new statements]()
+- [How to run the interpreter]()
+
+### Programming Reference
+FBASIC is an adaptive and extensible programming language interpreter.
+
 - [FBasic Programming Language Manual ](FAST.FBasicInterpreter/Documents/FBasicManual.md "FBasic Programming Language Manual ")
-- [How to add new statements](FAST.FBasicInterpreter/Documents/HowToAddNewStatements.md "new statements")
-- [How to run the interpreter](FAST.FBasicInterpreter/Documents/HowToRunInterpreter.md)
+
 
 ------------
 
