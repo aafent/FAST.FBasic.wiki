@@ -8,8 +8,8 @@ Contains the core FBASIC interpreter and related tools.
 
 In today’s rapidly evolving digital landscape, enterprises are confronted with unprecedented complexity, integration challenges, and accelerating business demands. This white paper presents a transformative adaptive decision engine platform designed to meet these challenges by seamlessly blending an extensible BASIC-inspired programming model, user-friendly low-code visual workflow composition, and powerful cross-environment execution capabilities. This platform enables developers, solution architects, and business analysts to collaboratively build, orchestrate, and optimize dynamic business rules, decision-making logic, and data-intensive processes in an intuitive, scalable, and highly customizable manner.
 
-- Read the [Envision](../Envision) for this project
-- Read the initial [White Paper](../White-Paper) and the revised [White-Paper-Rev.2](../White-Paper-Rev.2)
+- Read the [Envision](Envision) for this project
+- Read the initial [White Paper](White-Paper) and the revised [White Paper v2](White-Paper-Rev.2)
 
 ### Technical Documents 
 FBASIC is an adaptive and extensible programming language interpreter.
