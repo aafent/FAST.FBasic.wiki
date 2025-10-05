@@ -442,7 +442,7 @@ Event triggering is the act of generating a signal that notifies other parts of 
 significant action or condition has occurred. Essentially, it's the mechanism that initiates  
 the event-driven sequence.
 
-It is provided by the Library **FBasicEvents** and for further details see the document: [Events](event.md)
+It is provided by the Library **FBasicEvents** and for further details see the document: [Events](Language-Reference-Events)
 
 ---
 
