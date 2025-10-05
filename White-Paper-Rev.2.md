@@ -1,4 +1,4 @@
-# White Paper
+# White Paper <sub>(Version 2)</sub>
 
 ## Adaptive Decision Engine Platform: Visual, Extensible, and Scalable Business Logic for the Modern Enterprise
 
