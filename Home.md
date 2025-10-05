@@ -18,7 +18,7 @@ Technical documentation is the blueprint for understanding and utilizing any com
 ### Programming Reference
 FBASIC is an adaptive and extensible programming language interpreter.
 
-- [FBasic Programming Language Manual ](FAST.FBasicInterpreter/Documents/FBasicManual.md "FBasic Programming Language Manual ")
+- [FBasic Programming Language Manual ](Language-Reference-Manual "FBasic Programming Language Manual ")
 
 ------------
 <sup>
