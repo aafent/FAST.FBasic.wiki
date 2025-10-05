@@ -1,9 +1,5 @@
 ## FAST - FBASIC 
 
-Solution name: FAST.FBasic
-Contains the core FBASIC interpreter and related tools.
-
-------------
 ### Documentation about the Project
 
 In today’s rapidly evolving digital landscape, enterprises are confronted with unprecedented complexity, integration challenges, and accelerating business demands. This white paper presents a transformative adaptive decision engine platform designed to meet these challenges by seamlessly blending an extensible BASIC-inspired programming model, user-friendly low-code visual workflow composition, and powerful cross-environment execution capabilities. This platform enables developers, solution architects, and business analysts to collaboratively build, orchestrate, and optimize dynamic business rules, decision-making logic, and data-intensive processes in an intuitive, scalable, and highly customizable manner.
@@ -14,7 +10,8 @@ In today’s rapidly evolving digital landscape, enterprises are confronted with
 ### Technical Documents 
 Technical documentation is the blueprint for understanding and utilizing any complex system, and a programming language is no exception. This chapter serves as your guide to exploring FBASIC beyond its basic syntax. We'll delve into technical articles designed to illuminate the language's nuances and advanced features.   Our primary focus is on how FBASIC can be effectively embedded into diverse applications. Mastering this aspect is crucial for developers seeking to leverage FBASIC's power for specialized, integrated functionality. Prepare to enhance your programming toolkit with a comprehensive understanding of FBASIC's deeper capabilities and practical application within larger systems.
 
-- [What FBASIC is and what it is not]()  
+- [Install the Open Source project and use it](Installation)
+- [What FBASIC is and what it is not](What-is-and-what-is-not)  
 - [How to add new statements]()
 - [How to run the interpreter]()
 
