@@ -20,14 +20,13 @@ FBASIC is an adaptive and extensible programming language interpreter.
 
 - [FBasic Programming Language Manual ](FAST.FBasicInterpreter/Documents/FBasicManual.md "FBasic Programming Language Manual ")
 
-
 ------------
+<sup>
+_(check this documentation frequently for updates)_
 
-*(check this documentation frequently for updates)*
+* *FBasic is under GNU AFFERO GENERAL PUBLIC LICENSE, Version 3, 19 November 2007*
 
-*FBasic is under GNU AFFERO GENERAL PUBLIC LICENSE, Version 3, 19 November 2007*
-
-*FBASIC's initital inspiration and the initial code are from Timu5's project "BasicSharp".*
-
+* *FBASIC's initital inspiration and the initial code are from Timu5's project "BasicSharp".*
+</sup>
 
 
