@@ -21,8 +21,14 @@ You can use Visual Studio's Nuget Package Manager, or one of the following comma
 This is the easy part. You need absolute nothing more; so, setup your project as you plan!  
 Check the following resource for further familiarization:
 
-|-Solution-|---Description----|
-|FAST.FBasic|Contains the core FBASIC interpreter and related tools.|
+|Solution Name|
+|---|
+|FAST.FBasic|
+
+|Project|Description|Target|
+| --- | --- |---|
+|FAST.FBasicInterpreter|Contains the core FBASIC interpreter and related tools.|Class Library, Nuget Package|
+|FAST.FBasicInteractiveConsole|A very simple console program to test the code|Console program|
 
 *   [How to run the interpreter](https://github.com/aafent/FAST.FBasic/blob/main/FAST.FBasicInterpreter/Documents/HowToRunInterpreter.md)
 *   [Code examples](https://github.com/aafent/FAST.FBasic/blob/main/FAST.FBasicInterpreter/Documents/examplesA.md)
