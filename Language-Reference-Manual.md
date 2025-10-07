@@ -134,11 +134,13 @@ Both statements are used for input and output. They have only one argument, whic
 | Statement Reference | Notes                                         |
 |---------------------|-----------------------------------------------|
 | [PRINT](Language-Reference-Statement-PRINT) | See examples here and in statements manual page |
+| [INPUT](Language-Reference-Statement-INPUT) | See examples for input usage |
 
 
 _example:_
 
 > ```basic
+> print "Enter value for a1:";
 > input a1
 > print a1
 > ```
