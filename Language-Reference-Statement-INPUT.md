@@ -40,9 +40,9 @@ input a, b
 print "a:=" + a
 print "b:=" + b
 ```
-## Output handler
+## Input handler
 
-**Output Handler: The .NET Delegate for Content Delivery**
+**Input Handler: The .NET Delegate for Content Delivery**
 
 The Input Handler serves as the vital intermediary between the execution of a BASIC INPUT statement and the actual data proviting mechanism. In a modern compiler or interpreter leveraging the .NET framework, the INPUT command does not directly perform screen I/O. Instead, it relies on a .NET delegate to manage content delivery.
 
