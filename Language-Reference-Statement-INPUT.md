@@ -53,6 +53,6 @@ This delegate, typically structured as the following code, defines the contract 
     public delegate string InputFunction();
 ```
 
-The major benefit of this delegate-based approach is complete decoupling. The interpreter engine doesn't need to know if it's running in a command-line environment, a desktop application, or a web server. Developers can easily plug in different handler methods: one to write to Console.Out, another to append text to a graphical user interface (GUI) log window, or even one to enqueue messages for network transmission. This modularity ensures the system is highly testable and incredibly adaptable, allowing the classic PRINT functionality to integrate seamlessly into any sophisticated .NET application architecture.
+The major benefit of this delegate-based approach is complete decoupling. The interpreter engine doesn't need to know if it's running in a command-line environment, a desktop application, or a web server. Developers can easily plug in different handler methods: one to read from to Console.In, another to append text to a graphical user interface (GUI) log window, or even one to enqueue messages for network transmission. This modularity ensures the system is highly testable and incredibly adaptable, allowing the classic INPUT functionality to integrate seamlessly into any sophisticated .NET application architecture.
 
 
