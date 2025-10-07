@@ -6,17 +6,17 @@ FBasic syntax **represents the fundamental rules of a programming language**. Wi
 
 In this manual you can find the following chapters
 
-1.  Flow Control Statements
-2.  Loops
-3.  Statements
-4.  Debugging
-5.  Comments
-6.  Datatypes
-7.  Functions
-8.  Variables
-9.  Collections
-10.  Operators
-11.  Libraries and Add-Ons  
+1. Flow Control Statements
+1. Loops
+1. Statements
+1. Debugging
+1. Comments
+1. Datatypes
+1. Functions
+1. Variables
+1. Collections
+1. Operators
+1. Libraries and Add-Ons  
     1\. String functions  
     2\. Mathematical functions  
     3\. Date and Time functions   
@@ -131,9 +131,14 @@ Used to assign the value of an expression to a variable. Syntax is: **Let**  _v
 
 Both statements are used for input and output. They have only one argument, which is variable or literal. The input and the output handler should be installed.
 
+| Statement Reference | Notes                                         |
+|---------------------|-----------------------------------------------|
+| [PRINT](Language-Reference-Statement-PRINT) | See examples here and in statements manual page |
+
+
 _example:_
 
-> ```plaintext
+> ```basic
 > input a1
 > print a1
 > ```
