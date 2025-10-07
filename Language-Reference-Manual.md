@@ -501,6 +501,7 @@ Available statements are:
 *   Wrong argument(s) type. Check argument: {argNo}. {syntax} \[E126\]
 *   Wrong referred type. Expected: {expectedType}. {syntax} \[E127\]
 *   Request object error. An object expected but got null. \[E128\]
+*   {whatIsEmpty} is empty \[E129\]
 
 ### Exceptions:
 
