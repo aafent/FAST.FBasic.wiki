@@ -2,7 +2,7 @@
 
 Demonstrating SQL data and SDATA collections. Program loading the data  from a SQL SELECT statement  and store them in a SDATA collection. The just print the static data collection.
 
-```cs
+```basic
 REM 
 REM Data to SDATA Collection
 REM 
@@ -26,7 +26,7 @@ halt
 
 Demonstrating CURSOR, EOD(), FETCH, sql(), REST and the fetching data without the FOREACH…ENDFOREACH loop 
 
-```cs
+```basic
 REM Data count loop
 Cursor DATA1, "select top 20 id,name from sysobjects order by name"
 let row=0
@@ -59,7 +59,7 @@ EndIf
 
 Demonstrating long strings and remarks 
 
-```cs
+```basic
 REM Long string code
 let a=10 ' set the value 10 to variable a
 let ss=">>>
@@ -75,7 +75,7 @@ print ss
 
 Demonstrating GOSUB…RETURN statements 
 
-```cs
+```basic
 REM GOSUB...RETURN Test
 REM
 print "This is a GOSUB...RETURN EXAMPLE"
@@ -121,7 +121,7 @@ Return
 
 Demonstrating the Data functions library
 
-```cs
+```basic
 
 REM test program for DateFunctions library
 REM
