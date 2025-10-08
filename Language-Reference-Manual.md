@@ -208,12 +208,12 @@ In conclusion, FBASIC will consider the zero (0) numeric value as False, and any
 
 #### Built-ins functions:
 
-*   **str(n)**, converts a numeric value to a string value
-*   **num(s)**, converts a string value to a numeric value
-*   **abs(n)**, the absolute value of a numeric value
-*   **min(n,n)**, the minimum number between two
-*   **max(n,n)**, the maximum number between two
-*   **not(n)**, If the underlying number is **not equal** to the value for true (1) return True, otherwise returns False (-1)
+*   **str(n)**:, converts a numeric value to a string value
+*   **num(s)**:, converts a string value to a numeric value
+*   **abs(n)**:, the absolute value of a numeric value
+*   **min(n,n)**:, the minimum number between two
+*   **max(n,n)**:, the maximum number between two
+*   **Not(n)**:, If the underlying number is **not equal** to the value for true (1) return True, otherwise returns False (-1)
 
 ---
 
@@ -221,13 +221,13 @@ In conclusion, FBASIC will consider the zero (0) numeric value as False, and any
 
 Functions for string manipulation, available if library _FBasicStringFunctions_ is enabled.
 
-*   **len(string):** Returns the length (number of characters) of a string.
+*   **len(string)**: Returns the length (number of characters) of a string.
 *   **left(string, n)**: Extracts the first n characters from a string.
 *   **right(string, n)**: Extracts the last n characters from a string.
 *   **mid(string, start, length)**: Extracts a substring of a specific length from a string, starting at a given position.
 *   **ucase(string)**: Converts a string to uppercase.
 *   **lcase(string)**: Converts a string to lowercase.
-*   **instr(start, string1, string2): Returns the position of the first occurrence of string2 within string1, starting the search at the specified position.
+*   **instr(start, string1, string2)**: Returns the position of the first occurrence of string2 within string1, starting the search at the specified position.
 ---
 
 #### **Math Functions:**
@@ -249,17 +249,17 @@ FBASIC,  includes a variety of built-in mathematical functions to perform commo
 
 **Value Functions**
 
-*   **abs(X):** Returns the absolute value of X. This function is useful for ensuring a number is non-negative. Note that abs() functions is available without the math library.
-*   **sgn(X):** Returns the sign of X. It returns 1 if X>0, -1 if X\<0, and 0 if X=0.
-*   **rnd():** This function is used to generate a random number. Its behavior can vary between different versions of BASIC. Often, RND without an argument generates a random number between 0 and 1.
-*   **mod(X, Y):** Returns the remainder of X divided by Y. This is useful for various calculations, including determining even or odd numbers.
+*   **abs(X)**: Returns the absolute value of X. This function is useful for ensuring a number is non-negative. Note that abs() functions is available without the math library.
+*   **sgn(X)**: Returns the sign of X. It returns 1 if X>0, -1 if X\<0, and 0 if X=0.
+*   **rnd()**: This function is used to generate a random number. Its behavior can vary between different versions of BASIC. Often, RND without an argument generates a random number between 0 and 1.
+*   **mod(X, Y)**: Returns the remainder of X divided by Y. This is useful for various calculations, including determining even or odd numbers.
 
 
 **Integer and Rounding Functions**
 
-*   **int(X):** Returns the largest integer less than or equal to X. For positive numbers, this is equivalent to truncating the decimal part.
-*   **fix(X):** Returns the integer part of X by truncating the decimal part. For negative numbers, it behaves differently from INT. For example, fix(-3.7) returns -3, while int(-3.7) returns -4.
-*   **round(X,D):** Rounds X to D decimal places.
+*   **int(X)**: Returns the largest integer less than or equal to X. For positive numbers, this is equivalent to truncating the decimal part.
+*   **fix(X)**: Returns the integer part of X by truncating the decimal part. For negative numbers, it behaves differently from INT. For example, fix(-3.7) returns -3, while int(-3.7) returns -4.
+*   **round(X,D)**: Rounds X to D decimal places.
 
 
 **Constants**
