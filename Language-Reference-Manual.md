@@ -46,7 +46,7 @@ If statements can be nested. 
 
 _Example:_
 
-> ```plaintext
+> ```basic
 > If 1=1 Then
 > If 2=3 Then
 > assert 0
@@ -62,7 +62,7 @@ The **GOTO** statement is used to jump to a specific label within the source cod
 
 _Example 1:_
 
-> ```plaintext
+> ```basic
 > GoTo abc
 > assert 0
 > def:
@@ -76,7 +76,7 @@ The command **HALT** or **END** ends the processing of the current program and l
 
 _Example:_
 
-> ```plaintext
+> ```basic
 > RESULT 0
 > If a > 10 Then
 > RESULT 3
@@ -99,7 +99,7 @@ _Note: the word STEP known from other BASICs is not supported_. 
 
 _Example:_
 
-> ```plaintext
+> ```basic
 > For i = 1 To 10
 >   let a = a + 1
 >   print a
@@ -120,7 +120,7 @@ _Example:_
 
 Used to assign the value of an expression to a variable. Syntax is: **Let**  _varname_ **\=** _expression_
 
-> ```plaintext
+> ```basic
 > LET D=12
 > LET E=12^2
 > LET F=12^4
@@ -155,7 +155,7 @@ The RequestObjectHandler, handler should be installed.
 
 _example:_
 
-> ```plaintext
+> ```basic
 > let s="empty!"
 > print s
 > rinput TEST, NAME, s
@@ -176,7 +176,7 @@ _example:_
 
 _example:_
 
-> ```plaintext
+> ```basic
 > REM test code
 > let a=10 ' set the value 10 to variable a
 > ```
@@ -252,14 +252,14 @@ FBASIC,  includes a variety of built-in mathematical functions to perform commo
 *   **abs(X):** Returns the absolute value of X. This function is useful for ensuring a number is non-negative. Note that abs() functions is available without the math library.
 *   **sgn(X):** Returns the sign of X. It returns 1 if X>0, -1 if X\<0, and 0 if X=0.
 *   **rnd():** This function is used to generate a random number. Its behavior can vary between different versions of BASIC. Often, RND without an argument generates a random number between 0 and 1.
-*   **mod(X, Y): Returns the remainder of X divided by Y. This is useful for various calculations, including determining even or odd numbers.
+*   **mod(X, Y):** Returns the remainder of X divided by Y. This is useful for various calculations, including determining even or odd numbers.
 
 
 **Integer and Rounding Functions**
 
 *   **int(X):** Returns the largest integer less than or equal to X. For positive numbers, this is equivalent to truncating the decimal part.
-*   **fix(X):** Returns the integer part of X by truncating the decimal part. For negative numbers, it behaves differently from INT. For example, FIX(-3.7) returns -3, while INT(-3.7) returns -4.
-*   **round(X,D): Rounds X to D decimal places.
+*   **fix(X):** Returns the integer part of X by truncating the decimal part. For negative numbers, it behaves differently from INT. For example, fix(-3.7) returns -3, while int(-3.7) returns -4.
+*   **round(X,D):** Rounds X to D decimal places.
 
 
 **Constants**
@@ -311,7 +311,7 @@ FBASIC can consume collections that are bonded with the interpreter before the e
 
 _example, demonstration of CURSOR, nested ForEeach loops, and RESET statement_
 
-> ```plaintext
+> ```basic
 > REM Data count loop
 > Cursor DATA1, "select top 2 name from sysobjects order by name desc"
 > Cursor DATA2, "select top 5 id,name from sysobjects order by name"
@@ -336,7 +336,7 @@ For more examples: see the other paragraphs of this manual. 
 
 Using the statement SDATA the developer can define a static collection of data. For further information see the following example:
 
-```plaintext
+```basic
 REM SDATA Test
 REM 
 sdata Months "Jan","Feb","Mar"
@@ -416,7 +416,7 @@ SQL Data provider is designed to provide data collections based on a SQL stateme
 
 _example demonstrating the elements: CURSOR, FETCH, EOD(), RESET, GOTO, Labels_
 
-> ```plaintext
+> ```basic
 > REM Data print and count loop, two times
 > REM
 > Cursor DATA1, "select top 20 id,name from sysobjects order by name"
