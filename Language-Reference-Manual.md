@@ -227,7 +227,7 @@ Functions for string manipulation, available if library _FBasicStringFunctions_ 
 *   **mid(string, start, length)**: Extracts a substring of a specific length from a string, starting at a given position.
 *   **ucase(string)**: Converts a string to uppercase.
 *   **lcase(string)**: Converts a string to lowercase.
-
+*   **instr(start, string1, string2): Returns the position of the first occurrence of string2 within string1, starting the search at the specified position.
 ---
 
 #### **Math Functions:**
