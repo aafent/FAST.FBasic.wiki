@@ -252,11 +252,15 @@ FBASIC,  includes a variety of built-in mathematical functions to perform commo
 *   **abs(X):** Returns the absolute value of X. This function is useful for ensuring a number is non-negative. Note that abs() functions is available without the math library.
 *   **sgn(X):** Returns the sign of X. It returns 1 if X>0, -1 if X\<0, and 0 if X=0.
 *   **rnd():** This function is used to generate a random number. Its behavior can vary between different versions of BASIC. Often, RND without an argument generates a random number between 0 and 1.
+*   **mod(X, Y): Returns the remainder of X divided by Y. This is useful for various calculations, including determining even or odd numbers.
+
 
 **Integer and Rounding Functions**
 
 *   **int(X):** Returns the largest integer less than or equal to X. For positive numbers, this is equivalent to truncating the decimal part.
 *   **fix(X):** Returns the integer part of X by truncating the decimal part. For negative numbers, it behaves differently from INT. For example, FIX(-3.7) returns -3, while INT(-3.7) returns -4.
+*   **round(X,D): Rounds X to D decimal places.
+
 
 **Constants**
 
