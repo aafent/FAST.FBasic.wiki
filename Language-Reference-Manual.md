@@ -285,7 +285,8 @@ Date and Time functions listed here are available if library _FBasicDateFunction
 | year()      | year(d)               | Extract the year as an numeric value (integer) from a date variable. For example, year("26-10-2025") would return 2025. |
 | jtod()      | jtod(d)               | Converts the japan style of date (YYYY-MM-DD) to International (DD-MM-YYYY).  For example, JTOD("2025-10-26") would return “26-10-2025” | 
 | dtoj()      | dtoj(d)               | Converts the International (DD-MM-YYYY) date to japan style of date (YYYY-MM-DD). |
-| datediff()  | datediff (unit, d1, d2) | Calculates the differect bettween d2 and d1 and return the requestd unit. Units are: YEAR,MONTH,DAY. |
+| datediff()  | datediff(unit, d1, d2)| Calculates the differect bettween d2 and d1 and return the requestd unit. Units are: YEAR,MONTH,DAY. |
+| dateadd()   | dateadd(unit,num,d)   | Add the number of units to the input date d, and returns the new date. |
 
 
 The native time format is the HH:MM:SS.FFF. As the FBASIC does not support date or time as datatype, the functions will consider any valid value having this format as a time. Also the functions will consider valid a time of the formats:  HH:MM:SS, HH:MM, and the HH:MM:SS.FFF, HH:MM:SS.FF and HH:MM:SS.F
