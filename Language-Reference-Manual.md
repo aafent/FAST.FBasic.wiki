@@ -544,6 +544,7 @@ It is provided by the Library **FBasicStack**
 *   Wrong referred type. Expected: {expectedType}. {syntax} \[E127\]
 *   Request object error. An object expected but got null. \[E128\]
 *   {whatIsEmpty} is empty \[E129\]
+*   {whatIsOutOfRange} is out of range. {more} [E130]
 
 ### Exceptions:
 
