@@ -276,20 +276,26 @@ Date and Time functions in the BASIC programming language are used to handle and
 
 Date and Time functions listed here are available if library _FBasicDateFunctions_ is enabled.
 
-*   **date():** This function returns a string representing the current system date. The format typically includes the day, month, and year.
-*   **isdate(d)**: Check if the input string is a valid date.
-*   **day():** Extract the day as an numeric value (integer) from a date variable. For example, day("26-10-2025") would return 26.
-*   **month():** Extract the month as an numeric value (integer) from a date variable. For example, month("26-10-2025") would return 10.
-*   **year():** Extract the year as an numeric value (integer) from a date variable. For example, year("26-10-2025") would return 2025.
-*   **jtod():** Converts the japan style of date (YYYY-MM-DD) to International (DD-MM-YYYY).  For example, JTOD("2025-10-26") would return “26-10-2025”.
-*   **dtoj():** Converts the International (DD-MM-YYYY) date to japan style of date (YYYY-MM-DD).
+| Function    | Syntax                | Description                                      |
+|-------------|-----------------------|--------------------------------------------------|
+| date()      | date()                | This function returns a string representing the current system date. The format typically includes the day, month, and year. |
+| isdate()    | isdate(d)             | Check if the input string is a valid date. |
+| day()       | day(d)                | Extract the day as an numeric value (integer) from a date variable. For example, day("26-10-2025") would return 26. |
+| month()     | monrh(d)              | Extract the month as an numeric value (integer) from a date variable. For example, month("26-10-2025") would return 10. |
+| year()      | year(d)               | Extract the year as an numeric value (integer) from a date variable. For example, year("26-10-2025") would return 2025. |
+| jtod()      | jtod(d)               | Converts the japan style of date (YYYY-MM-DD) to International (DD-MM-YYYY).  For example, JTOD("2025-10-26") would return “26-10-2025” | 
+| dtoj()      | dtoj(d)               | Converts the International (DD-MM-YYYY) date to japan style of date (YYYY-MM-DD). |
+| datediff()  | datediff (unit, d1, d2) | Calculates the differect bettween d2 and d1 and return the requestd unit. Units are: YEAR,MONTH,DAY. |
+
 
 The native time format is the HH:MM:SS.FFF. As the FBASIC does not support date or time as datatype, the functions will consider any valid value having this format as a time. Also the functions will consider valid a time of the formats:  HH:MM:SS, HH:MM, and the HH:MM:SS.FFF, HH:MM:SS.FF and HH:MM:SS.F
 
-*   **time():** This function returns a string representing the current system time. The format is usually HH:MM:SS.
-*   **hour():** extracts the hours as an integer from a time variable.
-*   **minute():** extracts the minutes as an integer from a time variable.
-*   **second():** extracts the seconds as an integer from a time variable.
+| Function    | Syntax                | Description                                      |
+|-------------|-----------------------|--------------------------------------------------|
+| time()      | time()                | This function returns a string representing the current system time. The format is usually HH:MM:SS.  |
+| hour()      | hour(d)               | extracts the hours as an integer from a time variable. |
+| minute()    | minute(d)             | extracts the minutes as an integer from a time variable.  |
+| second()    | second(d)             | extracts the seconds as an integer from a time variable.  |
 
 ---
 
