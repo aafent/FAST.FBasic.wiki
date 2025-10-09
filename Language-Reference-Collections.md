@@ -63,9 +63,12 @@ The standard way to access all items in an SDATA collection is using the FOREACH
 | Statement / Element | Purpose | Example |
 | :---- | :---- | :---- |
 | RESET collection | Reset a collection and move the underlyning cursor to the first item | RESET names | 
-| FOREACH collection | Move the underlyning cursor to the next row of a collection. | FOREACH names ..... ENDFOREACH | 
+| FOREACH collection | Move the underlyning cursor to the next row of a collection. Do not use FETCH inside FOREACH loop | FOREACH names ..... ENDFOREACH names | 
+| ENDFOREACH collection | Trigger to fetch the next row from the collection and reloops | ENDFOREACH names | 
 | EOD(collection)              | Functions that inititalized and affected by the CURSOR, FETCH, REST, SCLEAR statements and is true when End Of Data (no more data) occurs | if EOD("names") THEN ... ENDIF | 
 
+Attention:
+* FOREACH...ENDFOREACH loop implicates an automated FETCH on every interation. Do not use FETCH inside such loops. 
 
 
 **Example of Iteration:**
