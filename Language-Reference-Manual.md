@@ -310,66 +310,12 @@ The native time format is the HH:MM:SS.FFF. As the FBASIC does not support date 
 
 ### Collections
 
-FBASIC can consume collections that are bonded with the interpreter before the execution of the program. To support the collection mechanism, the language offers the following elements:
+FBASIC supports data consumption from static or dynamic collections that must be bound to the interpreter environment prior to program execution. The language facilitates this collection mechanism through a set of built-in statements, functions, and optional add-on libraries.
 
-*   Loop: FOREACH…ENDFOREACH
-*   Statements: FETCH, RESET
-*   Functions: EOD, SCI, SCNT
-
-_example, demonstration of CURSOR, nested ForEeach loops, and RESET statement_
-
-> ```basic
-> REM Data count loop
-> Cursor DATA1, "select top 2 name from sysobjects order by name desc"
-> Cursor DATA2, "select top 5 id,name from sysobjects order by name"
-> let row=0
-> let tms=0
-> REM loop
-> ForEach DATA1
-> ForEach DATA2
->   let row=row+1
->   let msg= str(row)+": "+sql([DATA1.name])+", "+[DATA2.name]
->   print msg
-> EndForEach DATA2
-> reset DATA2 'Reset it is necessary only in the case that the flow will pass again from the FOREACH statement. 
-> EndForEach DATA1
-> ```
-
-For more examples: see the other paragraphs of this manual. 
+For further details, syntax of the statements, functions and examples see the **Chapter: [Language Reference - Collections](wiki/Language-Reference-Collections)**
 
 ---
 
-### Static Collections
-
-Using the statement SDATA the developer can define a static collection of data. For further information see the following example:
-
-```basic
-REM SDATA Test
-REM 
-sdata Months "Jan","Feb","Mar"
-sdata Months "Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"
-sdata DayNo 1,2,3,4,5,6,7
-let ln=1
-Foreach Months
-let msg=str(ln)+". "+[Months.Item]
-print msg
-let ln=ln+1
-EndForeach Months
-assert ln = 13
-
-print "Second list:"
-reset Months
-Foreach Months
-print [Months.Item]
-EndForeach Months
-
-print "Day Numbers:"
-Foreach DayNo
-print [DayNo.Item]
-EndForeach DayNo
-```
-
----
 
 ### Operators
 
@@ -413,46 +359,6 @@ Libraries are add-ons to the main FBASIC Interpreter that provide **functions**,
 *   **Events Triggering Library:** The name this library is: _FBasicEvents_ (see below for further information)
 
 ---
-
-### SQL Data Provider
-
-SQL Data provider is designed to provide data collections based on a SQL statement and handle it as a read only cursor. To active it add the library: _FBasicSQLDataAdapter_. Adding the following extensions to the language:
-
-*   Statements: CURSOR
-*   Functions: SQL
-
-_example demonstrating the elements: CURSOR, FETCH, EOD(), RESET, GOTO, Labels_
-
-> ```basic
-> REM Data print and count loop, two times
-> REM
-> Cursor DATA1, "select top 20 id,name from sysobjects order by name"
-> let row=0
-> let tms=0
-> REM loop
-> dataloop1:
->   fetch DATA1
->   If EOD("DATA1") Then
->      GoTo exitloop
->   End If
-> 
->   let row=row+1
->   let msg= str(row)+": "+sql([DATA1.id])+", "+sql([DATA1.name])
->   print msg
-> 
->   GoTo dataloop1
-> 
-> exitloop:
->   REM end loop
->   print "***EOD****"
->   let tms=tms+1
->   If (tms = 1) Then
->      reset DATA1
->      GoTo dataloop1
->   EndIf
-> ```
-
-To get the connection string, make a request to the “Request For Object” handler with Context=SQL, Group=CONNECTION, Name=ADAPTER and expecting a type of _IdatabaseConnectionAdapter_ as Object
 
 ---
 
