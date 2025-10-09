@@ -33,11 +33,13 @@ The SDATA collection is created and populated using the SDATA statement.
 
 | Statement / Element | Purpose | Example |
 | :---- | :---- | :---- |
-| SDATA collectionName value | Appends a single value to the end of the collection. | sdata names "John" |
-| SSET collectionName index identifier | Change the item that the index points to the value or variable | SSET names 1 "Jim" |
-| SCNT("collectionName") | Function returns the **total number of elements** (count) currently stored in the SDATA collection. | print SCNT("names") |
-| SCI("collectionName", index) | Function returns the **value** of the item at the specified 1-based index in the SDATA collection. | print SCI("names",1) |
-| \[collectionName.Item\] | An identifier with a special syntax used to reference the current fetched item's value. Need FETCH or FOREACH loop before use it. | \[names.Item\] |
+| SDATA collection value | Appends a single value to the end of the collection. | sdata names "John" |
+| SSET collection index identifier | Change the item that the index points to the value or variable | SSET names 1 "Jim" |
+| SCNT("collection") | Function returns the **total number of elements** (count) currently stored in the SDATA collection. | print SCNT("names") |
+| SCI("collection", index) | Function returns the **value** of the item at the specified 1-based index in the SDATA collection. | print SCI("names",1) |
+| \[collection.Item\] | An identifier with a special syntax used to reference the current fetched item's value. Need FETCH or FOREACH loop before use it. | \[names.Item\] |
+| RESET collection | Reset a collection and move the underlyning cursor to the first item | RESET names | 
+| FOREACH collection | Move the underlyning cursor to the next row of a collection. | FOREACH names ..... ENDFOREACH | 
 
 Special attention:
 * Function names for collections use capital (uppercase) letters (e.g., SCNT), which contradicts the convention for most other functions in FBASIC. Remember that statements are case-insensitive, but functions are case-sensitive.
@@ -47,6 +49,7 @@ Special attention:
 
 The following example demonstrates initializing an SDATA collection and populating it within a loop:
 
+```basic
 REM Initialize an empty SDATA collection named 'names'  
 sdata names ""
 
@@ -62,6 +65,7 @@ inputLoop:
      
    GoTo inputLoop  
 endInput:
+```
 
 ### **Retrieval and Iteration**
 
@@ -69,9 +73,9 @@ The standard way to access all items in an SDATA collection is using the FOREACH
 
 | Statement | Purpose |
 | :---- | :---- |
-| FOREACH collectionName | Move the underlyning cursor to the next row of a collection. |
-| \[collectionName.Field_Name\] | An identifier with a special syntax used *inside* a FOREACH loop to reference the current item's value. |
-| ENDFOREACH collectionName | Closes the loop structure. |
+| FOREACH collection | Move the underlyning cursor to the next row of a collection. |
+| \[collection.Field_Name\] | An identifier with a special syntax used *inside* a FOREACH loop to reference the current item's value. |
+| ENDFOREACH collection | Closes the loop structure. |
 
 **Example of Iteration:**
 
@@ -91,6 +95,7 @@ FBASIC provides dedicated statements and functions for advanced management of SD
 
 **Example using SSET and SCNT():**
 
+```basic
 sdata scores ""  
 sdata scores \[95\]  REM stores 95 at index 1  
 sdata scores \[88\]  REM stores 88 at index 2
@@ -101,6 +106,7 @@ print "Total items: " \+ total  REM Prints 2
 SSET scores, 2, 90  REM Change value at index 2 from 88 to 90  
 let newScore \= SCI(scores, 2\)  
 print "New score at index 2: " \+ newScore REM Prints 90
+```
 
 ## **2\. CURSOR Collections (Dynamic Data)**
 
@@ -137,6 +143,7 @@ EndForeach DATA1
 
 This method offers fine-grained control over reading records, often used with conditional branching using EOD().
 
+```basic
 dataloop1:  
 fetch DATA1  
 If EOD("DATA1") Then  
@@ -149,6 +156,7 @@ print msg
 GoTo dataloop1
 
 exitloop:
+```
 
 ## **3\. Data Provider Concept**
 
