@@ -74,7 +74,7 @@ _Complex:_
 ```cs
 ...
 Interpreter basic = new Interpreter(true, sourceCode);
-basic.printHandler = Console.WriteLine;
+basic.printHandler = Console.Write;
 basic.inputHandler = Console.ReadLine;
 basic.callHandler = null; // No call command will used
 basic.requestForObjectHandler = null; // No request handler will used
