@@ -35,6 +35,7 @@ The SDATA collection is created and populated using the SDATA statement.
 | :---- | :---- | :---- |
 | SDATA collection value | Appends a single value to the end of the collection. | sdata names "John" |
 | SSET collection index identifier | Change the item that the index points to the value or variable | SSET names 1 "Jim" |
+| SCLEAR collection | Clear the collections and empty all the contents. The collection is valid but empty of items | SCLEAR names | 
 | SCNT("collection") | Function returns the **total number of elements** (count) currently stored in the SDATA collection. | print SCNT("names") |
 | SCI("collection", index) | Function returns the **value** of the item at the specified 1-based index in the SDATA collection. | print SCI("names",1) |
 | \[collection.Item\] | An identifier with a special syntax used to reference the current fetched item's value. Need FETCH or FOREACH loop before use it. | \[names.Item\] |
