@@ -101,16 +101,15 @@ Special attention:
 **Example using SSET and SCNT():**
 
 ```basic
-sdata scores ""  
-sdata scores \[95\]  REM stores 95 at index 1  
-sdata scores \[88\]  REM stores 88 at index 2
+sdata scores [95]  ' stores 95 at index 1  
+sdata scores [88]  ' stores 88 at index 2
 
-let total \= SCNT(scores)  
-print "Total items: " \+ total  REM Prints 2
+let total = SCNT(scores)  
+print "Total items: " + total  ' Prints 2
 
-SSET scores, 2, 90  REM Change value at index 2 from 88 to 90  
-let newScore \= SCI(scores, 2\)  
-print "New score at index 2: " \+ newScore REM Prints 90
+SSET scores 2 90  ' Change value at index 2 from 88 to 90  
+let newScore = SCI(scores, 2)  
+print "New score at index 2: " + newScore ' Prints 90
 ```
 
 ## **2\. CURSOR Collections (Dynamic Data)**
