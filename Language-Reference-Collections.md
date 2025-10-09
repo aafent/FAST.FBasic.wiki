@@ -27,25 +27,15 @@ FBASIC is an **extensible** computer programming language whose core interpreter
 
 An SDATA collection is a dynamic, in-memory structure primarily designed to store and manage lists of primitive values (like strings or numbers) generated or manipulated within the FBASIC program's execution flow. It serves a similar role to an array or list in other languages, allowing for flexible data aggregation.
 
-### **Creation and Population**
+### **Creation, Population and Managment**
 
 The SDATA collection is created and populated using the SDATA statement.
 
 | Statement / Element | Purpose | Example |
 | :---- | :---- | :---- |
 | SDATA collection value | Appends a single value to the end of the collection. | sdata names "John" |
-| SSET collection index identifier | Change the item that the index points to the value or variable | SSET names 1 "Jim" |
 | SCLEAR collection | Clear the collections and empty all the contents. The collection is valid but empty of items. prior to clear the statements performs a RESET | SCLEAR names | 
-| SCNT("collection") | Function returns the **total number of elements** (count) currently stored in the SDATA collection. | print SCNT("names") |
-| SCI("collection", index) | Function returns the **value** of the item at the specified 1-based index in the SDATA collection. | print SCI("names",1) |
-| \[collection.Item\] | An identifier with a special syntax used to reference the current fetched item's value. Need FETCH or FOREACH loop before use it. | \[names.Item\] |
-| RESET collection | Reset a collection and move the underlyning cursor to the first item | RESET names | 
-| FOREACH collection | Move the underlyning cursor to the next row of a collection. | FOREACH names ..... ENDFOREACH | 
-
-Special attention:
-* Function names for collections use capital (uppercase) letters (e.g., SCNT), which contradicts the convention for most other functions in FBASIC. Remember that statements are case-insensitive, but functions are case-sensitive.
-* The collection name passed to these functions is treated as a string value or variable, not an identifier. Therefore, a literal collection name must be enclosed in quotes.
-* In FBASIC most of the of statements have the arguments as space separted, and functions have them as comma separated. This happend to avoid parsing waste time
+| SSET collection index identifier | Change the item that the index points to the value or variable | SSET names 1 "Jim" |
 
 ### **Population Example (from code)**
 
@@ -55,12 +45,12 @@ The following example demonstrates initializing an SDATA collection and populati
 inputLoop:  
    input nameInput
 
-   If nameInput \= "." Then  
+   If nameInput = "." Then  
       GoTo endInput  
    EndIf
 
    REM Store the name into the SDATA collection  
-   sdata names \[nameInput\]  
+   sdata names [nameInput]  
      
    GoTo inputLoop  
 endInput:
@@ -70,11 +60,13 @@ endInput:
 
 The standard way to access all items in an SDATA collection is using the FOREACH...ENDFOREACH loop structure.
 
-| Statement | Purpose |
-| :---- | :---- |
-| FOREACH collection | Move the underlyning cursor to the next row of a collection. |
-| \[collection.Field_Name\] | An identifier with a special syntax used *inside* a FOREACH loop to reference the current item's value. |
-| ENDFOREACH collection | Closes the loop structure. |
+| Statement / Element | Purpose | Example |
+| :---- | :---- | :---- |
+| RESET collection | Reset a collection and move the underlyning cursor to the first item | RESET names | 
+| FOREACH collection | Move the underlyning cursor to the next row of a collection. | FOREACH names ..... ENDFOREACH | 
+| EOD(collection)              | Functions that inititalized and affected by the CURSOR, FETCH, REST, SCLEAR statements and is true when End Of Data (no more data) occurs | if EOD("names") THEN ... ENDIF | 
+
+
 
 **Example of Iteration:**
 
@@ -88,11 +80,20 @@ EndForeach customers
 
 FBASIC provides dedicated statements and functions for advanced management of SDATA collections, granting array-like control.
 
-| Statement/Function | Syntax | Type | Description |
-| :---- | :---- | :---- | :---- |
-| **SSET** | SSET collectionName, index, value | Statement | **Sets/updates** the value of an item at a specific, 1-based index in the SDATA collection. |
-| **SCNT()** | SCNT(collectionName) | Function | Returns the **total number of elements** (count) currently stored in the SDATA collection. |
-| **SCI()** | SCI(collectionName, index) | Function | Returns the **value** of the item at the specified 1-based index in the SDATA collection. |
+| Statement / Element | Purpose | Example |
+| :---- | :---- | :---- |
+| SSET collection index value | **Sets/updates** the value of an item at a specific, 1-based index in the SDATA collection. | SSET names 1 "Jim" |
+| SCNT("collection") | Function returns the **total number of elements** (count) currently stored in the SDATA collection. | print SCNT("names") |
+| SCI("collection", index) | Function returns the **value** of the item at the specified 1-based index in the SDATA collection. | print SCI("names",1) |
+| \[collection.Item\] | An identifier with a special syntax used to reference the current fetched item's value. Need FETCH or FOREACH loop before use it. | \[names.Item\] |
+
+Special attention:
+* Function names for collections use capital (uppercase) letters (e.g., SCNT), which contradicts the convention for most other functions in FBASIC. Remember that statements are case-insensitive, but functions are case-sensitive.
+* The collection name passed to these functions is treated as a string value or variable, not an identifier. Therefore, a literal collection name must be enclosed in quotes.
+* In FBASIC most of the of statements have the arguments as space separted, and functions have them as comma separated. This happend to avoid parsing waste time
+
+
+
 
 **Example using SSET and SCNT():**
 
