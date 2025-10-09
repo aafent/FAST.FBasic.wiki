@@ -4,9 +4,9 @@
 
 In FBASIC, collections are fundamental data structures used to manage lists of values and result sets from data sources. While traditional single variables hold one value, collections allow a program to store and iterate over multiple related items efficiently. The two primary collection types referenced in the language are **SDATA** (or **Static**) and **CURSOR** (or **Fetchable**).
 
-## Understand the concept. 
+## Understand the concept
 
-As FBASIC is an extedable computer programming language, the core interpreter offering structures that are common to all modern languages and easy to translate it, statement by statement to another languages. The static collections are collections that are having most of the times just one dimension and are stored in the memory. The fetchable collections are accessible row by row without the ability to have direct access to one row by index. 
+FBASIC is an **extensible** computer programming language whose core interpreter provides fundamental **structures common to all modern languages**, facilitating the easy, statement-by-statement translation to other programming environments. Within FBASIC, data management is distinguished by two primary collection types: **static collections**, which are typically one-dimensional arrays of data stored directly and contiguously in memory for fast access, and **fetchable collections**, which are designed for sequential, row-by-row access and do not support direct, indexed lookup of individual rows.
 
 | Characteristic                            | Static | Fetchable | 
 |-------------------------------------------|--------|-----------|
@@ -31,10 +31,17 @@ An SDATA collection is a dynamic, in-memory structure primarily designed to stor
 
 The SDATA collection is created and populated using the SDATA statement.
 
-| Statement | Purpose | Example |
+| Statement / Element | Purpose | Example |
 | :---- | :---- | :---- |
-| SDATA collectionName "" | Initializes a new, empty collection. | sdata names "" |
-| SDATA collectionName \[value\] | Appends a single value to the end of the collection. | sdata names \[nameInput\] |
+| SDATA collectionName value | Appends a single value to the end of the collection. | sdata names "John" |
+| SSET collectionName index identifier | Change the item that the index points to the value or variable | SSET names 1 "Jim" |
+| SCNT("collectionName") | Function returns the **total number of elements** (count) currently stored in the SDATA collection. | print SCNT("names") |
+| SCI("collectionName", index) | Function returns the **value** of the item at the specified 1-based index in the SDATA collection. | print SCI("names",1) |
+| \[collectionName.Item\] | An identifier with a special syntax used to reference the current fetched item's value. Need FETCH or FOREACH loop before use it. | \[names.Item\] |
+
+Special attention:
+* Function names for collections use capital (uppercase) letters (e.g., SCNT), which contradicts the convention for most other functions in FBASIC. Remember that statements are case-insensitive, but functions are case-sensitive.
+* The collection name passed to these functions is treated as a string value or variable, not an identifier. Therefore, a literal collection name must be enclosed in quotes.
 
 ### **Population Example (from code)**
 
@@ -62,15 +69,15 @@ The standard way to access all items in an SDATA collection is using the FOREACH
 
 | Statement | Purpose |
 | :---- | :---- |
-| FOREACH collectionName | Begins a loop that iterates through every item in the collection. |
-| \[collectionName.Item\] | A special syntax used *only* inside a FOREACH loop to reference the current item's value. |
+| FOREACH collectionName | Move the underlyning cursor to the next row of a collection. |
+| \[collectionName.Field_Name\] | An identifier with a special syntax used *inside* a FOREACH loop to reference the current item's value. |
 | ENDFOREACH collectionName | Closes the loop structure. |
 
 **Example of Iteration:**
 
-Foreach names  
-   print \[names.Item\]  
-EndForeach names
+Foreach customers  
+   print \[names.FirstName\]  
+EndForeach customers
 
 ### **Explicit SDATA Manipulation Statements and Functions**
 
