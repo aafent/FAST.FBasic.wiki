@@ -75,7 +75,7 @@ Attention:
 
 ```basic
 Foreach customers  
-   print \[names.FirstName\]  
+   print [names.FirstName]  
 EndForeach customers
 ```
 
@@ -88,7 +88,7 @@ FBASIC provides dedicated statements and functions for advanced management of SD
 | SSET collection index value | **Sets/updates** the value of an item at a specific, 1-based index in the SDATA collection. | SSET names 1 "Jim" |
 | SCNT("collection") | Function returns the **total number of elements** (count) currently stored in the SDATA collection. | print SCNT("names") |
 | SCI("collection", index) | Function returns the **value** of the item at the specified 1-based index in the SDATA collection. | print SCI("names",1) |
-| \[collection.Item\] | An identifier with a special syntax used to reference the current fetched item's value. Need FETCH or FOREACH loop before use it. | \[names.Item\] |
+| [collection.Item] | An identifier with a special syntax used to reference the current fetched item's value. Need FETCH or FOREACH loop before use it. | [names.Item] |
 
 Special attention:
 * Function names for collections use capital (uppercase) letters (e.g., SCNT), which contradicts the convention for most other functions in FBASIC. Remember that statements are case-insensitive, but functions are case-sensitive.
@@ -101,8 +101,8 @@ Special attention:
 **Example using SSET and SCNT():**
 
 ```basic
-sdata scores [95]  ' stores 95 at index 1  
-sdata scores [88]  ' stores 88 at index 2
+sdata scores 95  ' stores 95 at index 1  
+sdata scores 88  ' stores 88 at index 2
 
 let total = SCNT(scores)  
 print "Total items: " + total  ' Prints 2
