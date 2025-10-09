@@ -23,7 +23,7 @@ In this manual you can find the following chapters
     4\. SQL Data provider  
     5\. Events triggering  
     6\. Placeholder Replacer  
-    7\. Stack managment  
+    7\. Stack Library
 
 12.  Handlers
 13.  Error Messages
@@ -388,25 +388,12 @@ Available statements are:
 |**PHVSDATA colName intext** | Similar to PHSDATA but it is collection all the identifiers are used.|
 
 ---
-### Stack managment.
+### Stack Library.
 
 Stack functionality is provided and the stack can hold values by pushing a variable or a value to the stack.  
 It is provided by the Library **FBasicStack**
 
-**Statements** Syntax:
-
-|Statement|Description|
-|---------|-----------|
-|PUSH Identifier      | push value on stack |
-|POP Identifier       | Pop from stack to the identifier |
-|STACKPEEK Identifier | Peek the top of the stack to the identifier |
-
-**Functions** Syntax:
-
-|Function| Syntax      |Description|
-|--------|-------------|----------------|
-|stackcnt| stackcnt()  | Returns the number of items in the stack |
-
+> For further technical details and sytax about stack managment statements and functions  *see chapter* ["Language Reference Stack Library"](Language-Reference-Stack-Library)
 
 ---
 
