@@ -156,10 +156,9 @@ Cursor c1, "select top 20 id,name where type='S' from sysobjects order by name"
 
 ---
 
+## 3\. More examples
 
-### More examples 
-
-#### **Example**, Standard FOREACH Loop
+### **Example**, Standard FOREACH Loop
 
 This is the most common and robust method for processing all records in the result set.
 
@@ -169,7 +168,7 @@ Foreach DATA1
 EndForeach DATA1
 ```
 
-#### **Example**, Manual FETCH Loop
+### **Example**, Manual FETCH Loop
 
 This method offers fine-grained control over reading records, often used with conditional branching using EOD().
 
@@ -188,7 +187,7 @@ GoTo dataloop1
 exitloop:
 ```
 
-#### **Example**,Static Collection
+### **Example**,Static Collection
 
 Using the statement SDATA the developer can define a **static** collection of data. For further information see the following example:
 
@@ -218,7 +217,7 @@ print [DayNo.Item]
 EndForeach DayNo
 ```
 
-#### **Example**, demonstration of CURSOR, nested ForEeach loops, and RESET statement
+### **Example**, demonstration of CURSOR, nested ForEeach loops, and RESET statement
 
 
 ```basic
@@ -238,7 +237,7 @@ EndForeach DayNo
   EndForEach DATA1
 ```
 
-#### **Example**, demonstrating the elements: CURSOR, FETCH, EOD(), RESET, GOTO, Labels
+### **Example**, demonstrating the elements: CURSOR, FETCH, EOD(), RESET, GOTO, Labels
 
 > SQL Data provider is designed to provide data collections based on a SQL statement and handle it as a read only cursor. To active it add the library:_FBasicSQLDataAdapter_. 
 > Adding the following extensions to the language:
@@ -275,7 +274,7 @@ EndForeach DayNo
 
 ---
 
-## **3\. Connection to the Database**
+## **4\. Connection to the Database**
 
 Library _FBasicSQLDataAdapter_ does not have any mechanism to specify the connection to the database, but is using the Request For Object Handler to request an initialized database connection object. So, the delgation for the **requestForObjectHandler** of the interpreter has to be specified before program execution. 
 
