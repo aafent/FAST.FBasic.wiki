@@ -188,6 +188,91 @@ GoTo dataloop1
 exitloop:
 ```
 
+#### **Example**,Static Collection
+
+Using the statement SDATA the developer can define a **static** collection of data. For further information see the following example:
+
+```basic
+REM SDATA Test
+REM 
+sdata Months "Jan","Feb","Mar"
+sdata Months "Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"
+sdata DayNo 1,2,3,4,5,6,7
+let ln=1
+Foreach Months
+let msg=str(ln)+". "+[Months.Item]
+print msg
+let ln=ln+1
+EndForeach Months
+assert ln = 13
+
+print "Second list:"
+reset Months
+Foreach Months
+print [Months.Item]
+EndForeach Months
+
+print "Day Numbers:"
+Foreach DayNo
+print [DayNo.Item]
+EndForeach DayNo
+```
+
+#### **Example**, demonstration of CURSOR, nested ForEeach loops, and RESET statement
+
+
+```basic
+  REM Data count loop
+  Cursor DATA1, "select top 2 name from sysobjects order by name desc"
+  Cursor DATA2, "select top 5 id,name from sysobjects order by name"
+  let row=0
+  let tms=0
+  REM loop
+  ForEach DATA1
+  ForEach DATA2
+    let row=row+1
+    let msg= str(row)+": "+sql([DATA1.name])+", "+[DATA2.name]
+    print msg
+  EndForEach DATA2
+  reset DATA2 'Reset it is necessary only in the case that the flow will pass again from the FOREACH statement. 
+  EndForEach DATA1
+```
+
+#### **Example**, demonstrating the elements: CURSOR, FETCH, EOD(), RESET, GOTO, Labels
+
+> SQL Data provider is designed to provide data collections based on a SQL statement and handle it as a read only cursor. To active it add the library:_FBasicSQLDataAdapter_. 
+> Adding the following extensions to the language:
+
+```basic
+  REM Data print and count loop, two times
+  REM
+  Cursor DATA1, "select top 20 id,name from sysobjects order by name"
+  let row=0
+  let tms=0
+  REM loop
+  dataloop1:
+    fetch DATA1
+    If EOD("DATA1") Then
+       GoTo exitloop
+    End If
+  
+    let row=row+1
+    let msg= str(row)+": "+sql([DATA1.id])+", "+sql([DATA1.name])
+    print msg
+  
+    GoTo dataloop1
+  
+  exitloop:
+    REM end loop
+    print "***EOD****"
+    let tms=tms+1
+    If (tms = 1) Then
+       reset DATA1
+       GoTo dataloop1
+    EndIf
+```
+
+
 ---
 
 ## **3\. Connection to the Database**
