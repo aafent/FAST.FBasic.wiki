@@ -312,7 +312,9 @@ The native time format is the HH:MM:SS.FFF. As the FBASIC does not support date 
 
 FBASIC supports data consumption from static or dynamic collections that must be bound to the interpreter environment prior to program execution. The language facilitates this collection mechanism through a set of built-in statements, functions, and optional add-on libraries.
 
-For further details, syntax of the statements, functions and examples see the **Chapter: [Language Reference - Collections](Language-Reference-Collections)**
+
+> For further details, syntax of the statements, functions and examples see the **Chapter: [Language Reference - Collections](Language-Reference-Collections)**
+
 
 ---
 
