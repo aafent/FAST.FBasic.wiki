@@ -1,14 +1,12 @@
-**PAGE UNDER CONSTRUCTION **
-
 # **Language Reference Collections**
 
-In FBASIC, collections are fundamental data structures used to manage lists of values and result sets from data sources. While traditional single variables hold one value, collections allow a program to store and iterate over multiple related items efficiently. The two primary collection types referenced in the language are **SDATA** (or **Static**) and **CURSOR** (or **Fetchable**).
+In FBASIC, collections are fundamental data structures used to manage lists of values and result sets from data sources. While traditional single variables hold one value, collections allow a program to store and iterate over multiple related items efficiently. The two primary collection types referenced in the language are **Static** (or **SDATA**) and **Dynamic** (**Fetchable**).
 
 ## Understand the concept
 
 FBASIC is an **extensible** computer programming language whose core interpreter provides fundamental **structures common to all modern languages**, facilitating the easy, statement-by-statement translation to other programming environments. Within FBASIC, data management is distinguished by two primary collection types: **static collections**, which are typically one-dimensional arrays of data stored directly and contiguously in memory for fast access, and **fetchable collections**, which are designed for sequential, row-by-row access and do not support direct, indexed lookup of individual rows.
 
-| Characteristic                            | Static | Fetchable | 
+| Characteristic                            | Static | Dynamic   | 
 |-------------------------------------------|--------|-----------|
 | In memory                                 | Yes    | No        |
 | Access row by index                       | Yes    | No        |
@@ -23,7 +21,7 @@ FBASIC is an **extensible** computer programming language whose core interpreter
 | Statement SSET                            | Yes    | No        |
 
 
-## **1\. SDATA Collections (Static Data)**
+## **1\. Static Data Collections (SDATA)**
 
 An SDATA collection is a dynamic, in-memory structure primarily designed to store and manage lists of primitive values (like strings or numbers) generated or manipulated within the FBASIC program's execution flow. It serves a similar role to an array or list in other languages, allowing for flexible data aggregation.
 
@@ -112,32 +110,56 @@ let newScore = SCI(scores, 2)
 print "New score at index 2: " + newScore ' Prints 90
 ```
 
-## **2\. CURSOR Collections (Dynamic Data)**
+---
 
-The CURSOR collection is a special type of collection that acts as a wrapper for external data sources, specifically SQL results. It is designed for efficient, record-by-record retrieval of data without loading the entire dataset into memory at once.
+## **2\. Dynamic Data Collections (Dynamic or Fetchable Data)**
+
+The core of FBASIC interpreter supports the functionallity of Dynamic and Fetchable Data, but does not offer any way to use them because does not have builtin functionality to access any kind of such data. To gain access to your data via a dynamic collection, you need to implement a **Data Provider** and a **Library** that will give programming statements and functions to the FBASIC interpreter. 
+
+With the package as addons are avaiable the following FBASIC Libraries: 
+> * **FBasicSQLDataAdapter**, where provide access to fetchable SQL Statements, is a special type of collection that acts as a wrapper for external data sources, most of the cases SQL results. It is designed for efficient, record-by-record retrieval of data without loading the entire dataset into memory at once.
+> * 
+
+Each of the libraries offering Dynamic Data Collection functionallity, implements its own statements to declare the fetchable data. The buildin _FBasicSQLDataAdapter_ is using the statement _*CURSOR*_ where it is included into current documentation.  
+
+### 2.1\. Library: _FBasicSQLDataAdapter_
 
 ### **Creation**
 
-The CURSOR collection is created using the CURSOR statement, which typically executes a SQL query against a configured data provider.
+| Statement / Element | Purpose | Example |
+| :---- | :---- | :---- |
+| CURSOR collection, sql_statment | Declare a SQL cursor for a data retrival command (eg SELECT) | cursor DATA1, "select top 20 id,name from friends order by name" | 
 
-**Syntax:** Cursor collectionName, "SQL Statement"
+**Attention:** In contradiction with most of the FBASIC's statements, _CURSOR_ syntax needs comma (,) after the collection name.
 
 **Example:**
 
 ```basic
-Cursor DATA1, "select top 20 id,name where type='S' from sysobjects order by name"
+Cursor c1, "select top 20 id,name where type='S' from sysobjects order by name"
 ```
+
 
 ### **Retrieval and Navigation Statements and Functions**
 
-| Statement/Function | Syntax | Type | Description |
-| :---- | :---- | :---- | :---- |
-| **FETCH** | FETCH collectionName | Statement | Reads the **next record** from the cursor's result set, making its fields accessible for use. |
-| **RESET** | RESET collectionName | Statement | **Resets the cursor position** back to the beginning of the result set, allowing the program to iterate over the data again. |
-| **EOD()** | EOD("collectionName") | Function | Returns a boolean value (true/false) indicating if the **End Of Data** has been reached for the specified cursor. |
-| **Field Access** | \[collectionName.FieldName\] | Syntax | Accesses the value of a field from the currently fetched record. |
+| Statement / Element   | Purpose | Example |
+| :-------------------- | :------ | :------ |
+| RESET collection      | Reset a collection and move the underlyning cursor to the first item | RESET names | 
+| FOREACH collection    | Move the underlyning cursor to the next row of a collection. Do not use FETCH inside FOREACH loop | FOREACH names ..... ENDFOREACH names | 
+| ENDFOREACH collection | Trigger to fetch the next row from the collection and reloops | ENDFOREACH names | 
+| EOD(collection)       | Functions that inititalized and affected by the CURSOR, FETCH, REST, SCLEAR statements and is true when End Of Data (no more data) occurs | if EOD("names") THEN ... ENDIF | 
+| sql(v)                | Surrounds the input value with quotes if the input variable is string  | sql(1) **or** sql(var1) **or** sql("john") |
+| [collection.field_name] | **Field reference** getting the value of a field from the currently fetched record. | print "[c1.id], [c1.name]" |
 
-#### **A. Standard FOREACH Loop**
+
+
+**Note:** Functions and statements designed for **static collections** (e.g., `_SSET_`, `_SCNT()`, `_SCI()`, `[collection.Item]`) **do not apply** to **dynamic collections**. Attempting to use them on dynamic collections may result in **unpredictable behavior** or **errors**.
+
+---
+
+
+### More examples 
+
+#### **Example**, Standard FOREACH Loop
 
 This is the most common and robust method for processing all records in the result set.
 
@@ -147,7 +169,7 @@ Foreach DATA1
 EndForeach DATA1
 ```
 
-#### **B. Manual FETCH Loop**
+#### **Example**, Manual FETCH Loop
 
 This method offers fine-grained control over reading records, often used with conditional branching using EOD().
 
@@ -166,17 +188,44 @@ GoTo dataloop1
 exitloop:
 ```
 
-## **3\. Data Provider Concept**
+---
 
-The Data Provider is a crucial component that extends FBASIC's core functionality, serving as the bridge between the program's execution environment and external data sources, typically relational databases accessible via SQL.
+## **3\. Connection to the Database**
 
-### **Role and Function**
+Library _FBasicSQLDataAdapter_ does not have any mechanism to specify the connection to the database, but is using the Request For Object Handler to request an initialized database connection object. So, the delgation for the **requestForObjectHandler** of the interpreter has to be specified before program execution. 
 
-The Data Provider is an external adapter, configured at the interpreter level, that executes the following responsibilities:
+Durring the program execution, when the data adapter needs the database connection object, use a request with the following parameters: 
 
-1. **Connection Management:** It establishes and maintains the necessary connection to the external database (e.g., SQL Server, Oracle, or a file-based database).  
-2. **SQL Execution:** It receives the raw SQL query string passed through the CURSOR statement. It executes this query against the configured database.  
-3. **Result Set Wrapping:** Instead of returning the raw data, the Data Provider wraps the query results into a **CURSOR** collection. This design ensures that FBASIC can efficiently process large datasets record-by-record without loading the entire result into memory, facilitating data streaming.
+|            | Context | Group      | Name                         | 
+| ---------- | ------- | ---------- | ---------------------------- | 
+| Values:    | SQL     | CONNECTION | cursor_name                  |  
+| Example:   | SQL     | CONNECTION | DATA1                        |
 
-The CURSOR collection is entirely dependent on a correctly configured Data Provider being available to the FBASIC environment. If the Data Provider is not configured or fails to execute the SQL, the CURSOR statement will result in a runtime exception.
+**Example of Interpreter Initialization**
+
+```cs
+            this.env = new();
+            env.DefaultEnvironment();
+...
+            env.requestForObjectHandler = (context, group, name) =>
+            {
+                if ($"{context}.{group}.{name}" == "SQL.CONNECTION.DATA1") 
+                {
+                    string cs = "<replace with your CS hear>";
+                    var connection = new OdbcConnection(cs);
+                    return connection;
+                }
+                if ($"{context}.{group}.{name}" == "IN.TEST.NAME") return "THIS IS AN IN TEST!";
+                return null;
+            };
+            env.AddLibrary(new FBasicSQLDataAdapter());
+...
+```
+
+
+.
+
+
+
+
 
