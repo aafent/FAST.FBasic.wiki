@@ -50,9 +50,6 @@ Special attention:
 The following example demonstrates initializing an SDATA collection and populating it within a loop:
 
 ```basic
-REM Initialize an empty SDATA collection named 'names'  
-sdata names ""
-
 inputLoop:  
    input nameInput
 
@@ -79,9 +76,11 @@ The standard way to access all items in an SDATA collection is using the FOREACH
 
 **Example of Iteration:**
 
+```basic
 Foreach customers  
    print \[names.FirstName\]  
 EndForeach customers
+```
 
 ### **Explicit SDATA Manipulation Statements and Functions**
 
@@ -120,7 +119,9 @@ The CURSOR collection is created using the CURSOR statement, which typically exe
 
 **Example:**
 
+```basic
 Cursor DATA1, "select top 20 id,name where type='S' from sysobjects order by name"
+```
 
 ### **Retrieval and Navigation Statements and Functions**
 
@@ -135,9 +136,11 @@ Cursor DATA1, "select top 20 id,name where type='S' from sysobjects order by nam
 
 This is the most common and robust method for processing all records in the result set.
 
+```basic
 Foreach DATA1  
    sdata names \[DATA1.name\]  
 EndForeach DATA1
+```
 
 #### **B. Manual FETCH Loop**
 
@@ -171,3 +174,4 @@ The Data Provider is an external adapter, configured at the interpreter level, t
 3. **Result Set Wrapping:** Instead of returning the raw data, the Data Provider wraps the query results into a **CURSOR** collection. This design ensures that FBASIC can efficiently process large datasets record-by-record without loading the entire result into memory, facilitating data streaming.
 
 The CURSOR collection is entirely dependent on a correctly configured Data Provider being available to the FBASIC environment. If the Data Provider is not configured or fails to execute the SQL, the CURSOR statement will result in a runtime exception.
+
