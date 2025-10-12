@@ -32,25 +32,12 @@ In this manual you can find the following chapters
 ### Flow Control
 
 *   [IF … THEN … ELSE … ENDIF](Language-Reference,-Flow-Control-IF-Statement)
-*   GOTO
-*   GOSUB … RETURN
+*   [GOTO](Language-Reference,-Flow-Control-GOTO-Statement)
+*   [GOSUB … RETURN](Language-Reference,-Flow-Control-GOSUB-Statement)
 *   CALL
 *   HALT or END
 *   RESULT
 
-#### Statements GOTO, GOSUB…RETURN
-
-The **GOTO** statement is used to jump to a specific label within the source code; it takes a label (which is a word that ends in a colon).  It is a permanent jump to a new program location. Having the same syntax, the **GOSUB** statement performs **a temporary jump to a separate section of code, from which you will later return** (via the **RETURN** command). Every gosub command must be matched by a corresponding return command. 
-
-_Example 1:_
-
-> ```basic
-> GoTo abc
-> assert 0
-> def:
-> assert 1
-> Halt
-> ```
 
 #### Statement HALT or END, RESULT
 
