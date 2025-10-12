@@ -31,30 +31,12 @@ In this manual you can find the following chapters
 
 ### Flow Control
 
-*   IF … THEN … ELSE … ENDIF
+*   [IF … THEN … ELSE … ENDIF](Language-Reference,-Flow-Control-IF-Statement)
 *   GOTO
 *   GOSUB … RETURN
 *   CALL
 *   HALT or END
 *   RESULT
-
-#### Statement IF
-
-If statements can be nested. 
-
-> Attention: The EndIf statement is without any space
-
-_Example:_
-
-> ```basic
-> If 1=1 Then
-> If 2=3 Then
-> assert 0
-> EndIf
-> Else
-> assert 0
-> EndIf
-> ```
 
 #### Statements GOTO, GOSUB…RETURN
 
