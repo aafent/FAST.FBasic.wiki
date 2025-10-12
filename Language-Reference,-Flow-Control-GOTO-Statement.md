@@ -50,7 +50,7 @@ A **Label** is a marker in the code that serves as the destination for a `GOTO` 
 
 4.  **Flow:** When execution reaches a Label, it simply continues to the next statement unless it arrived via a `GOTO` or `GOSUB`.
 
-### Example Usage: Creating a Loop
+### Example - 1, Usage: Creating a Loop
 
 This example demonstrates how to use `GOTO` and a Label to create a simple counting loop structure, similar to the pattern found in `Biorhythm.bas` for iteration.
 
@@ -72,5 +72,16 @@ print "Loop finished."
 HALT
 
 ```
+
+### Example - 2, The test unit code**
+
+```basic
+GoTo abc
+assert 0
+def:
+assert 1
+Halt
+```
+
 
 ---
