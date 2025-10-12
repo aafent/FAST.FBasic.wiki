@@ -42,7 +42,7 @@ ENDIF
 4. **Block Termination:** Every `IF` statement block, regardless of whether it includes an `ELSE` clause, must be explicitly closed with the single keyword **`ENDIF`** (no space between `END` and `IF`).
 
 
-### Block Form Example
+### Example 1
 
 This example demonstrates the block structure, checking a variable and executing different print commands based on the result.
 
@@ -58,5 +58,18 @@ ELSE
 ENDIF
 
 ```
-```
 
+
+### Example 2 - Nested IFs
+
+```basic
+
+If 1=1 Then
+   If 2=3 Then
+      assert 0
+   EndIf
+Else
+   assert 0
+EndIf
+
+```
