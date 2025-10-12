@@ -30,5 +30,5 @@ Check the following resource for further familiarization:
 |FAST.FBasicInterpreter|Contains the core FBASIC interpreter and related tools.|Class Library, Nuget Package|
 |FAST.FBasicInteractiveConsole|A very simple console program to test the code|Console program|
 
-*   [How to run the interpreter](https://github.com/aafent/FAST.FBasic/blob/main/FAST.FBasicInterpreter/Documents/HowToRunInterpreter.md)
-*   [Code examples](https://github.com/aafent/FAST.FBasic/blob/main/FAST.FBasicInterpreter/Documents/examplesA.md)
+*   [How to run the interpreter](Use-the-interpreter)
+*   [Code examples](Examples-A1)
