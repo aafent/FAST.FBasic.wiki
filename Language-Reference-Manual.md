@@ -409,6 +409,7 @@ It is provided by the Library **FBasicStack**
 *   Request object error. An object expected but got null. \[E128\]
 *   {whatIsEmpty} is empty \[E129\]
 *   {whatIsOutOfRange} is out of range. {more} [E130]
+*   Inline IF cannot contain IF. Use AND instead. [E131]
 
 ### Exceptions:
 
