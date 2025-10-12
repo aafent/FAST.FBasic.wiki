@@ -1,6 +1,6 @@
 ## FBASIC Flow Control: GOTO and Labels
 
-The **GOTO** statement is a fundamental control flow mechanism in FBASIC that allows the program's execution to jump unconditionally to a specific, named point within the code, known as a **Label**.
+The **GOTO** statement is a fundamental control flow mechanism in FBASIC that allows the program's execution to jump unconditionally to a specific, named point within the code, known as a **Label**.  It is a permanent jump to a new program location. Having the same syntax, the **GOSUB** statement performs **a temporary jump to a separate section of code, from which you will later return** (via the **RETURN** command). Every gosub command must be matched by a corresponding return command (see the Reference Manual for the Syntax). 
 
 ---
 
