@@ -57,9 +57,11 @@ ENDIF
 
 2. **`THEN` Placement:** The **`THEN`** keyword must be on the same line as the **`IF`** statement. The commands to be executed start on the subsequent line.
 
-3. **`ELSE` (Optional):** The `ELSE` block is optional. If the condition is false and the `ELSE` block is omitted, execution continues directly after the `ENDIF`.
+3. When after THEN is a new-line, the IF classifed as block statement and the ENDIF is expected. When after THEN follows statement, the IF statements is in-line and just a one statement is expected. In-line IFs does not support ELSE and does not need ENDIF.
 
-4. **Block Termination:** Every `IF` statement block, regardless of whether it includes an `ELSE` clause, must be explicitly closed with the single keyword **`ENDIF`** (no space between `END` and `IF`).
+4. **`ELSE` (Optional):** The `ELSE` block is optional. If the condition is false and the `ELSE` block is omitted, execution continues directly after the `ENDIF`.
+
+5. **Block Termination:** Every `IF` statement block, regardless of whether it includes an `ELSE` clause, must be explicitly closed with the single keyword **`ENDIF`** (no space between `END` and `IF`).
 
 
 ### Example 1
