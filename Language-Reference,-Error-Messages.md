@@ -41,7 +41,7 @@ The FBASIC system raises a comprehensive set of messages to help developers debu
 | E130 | {whatIsOutOfRange} is out of range. {more} | An index, value, or parameter exceeded its acceptable minimum or maximum bounds. |
 | E131 | Inline IF cannot contain IF. Use AND instead. | A restriction on the complexity of conditional logic within an inline `IF` statement. |
 | E132 | Internal error. {moreText} | A catch-all for errors within the interpreter's internal logic that are not covered by other specific codes. |
-| E133 | {what} is already defined. {more} [E133] |
+| E133 | {what} is already defined. {more} [E133] | The identifier or the item is already defined and cannot redefined. |
 ---
 
 ## Exceptions
