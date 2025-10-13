@@ -26,7 +26,7 @@ In this manual you can find the following chapters
     7\. Stack Library
 
 12.  Handlers
-13.  Error Messages
+13.  [Error Messages](Language-Reference,-Error-Messages)
 ---
 
 ### Flow Control
@@ -381,61 +381,9 @@ It is provided by the Library **FBasicStack**
 
 ## Error messages
 
-### Errors:
+The FBASIC system raises a comprehensive set of messages to help developers debug their code and address operational issues. These messages are primarily divided into Errors and Exceptions, more categories can listed for error message have their source in **Statement and Functions Libraries**.
 
-*   The Request For Object Handler is not installed ({context},{group},{name}) \[E100\]
-*   Cannot get object for: ({context},{group},{name}) \[E101\]
-*   Expecting {tok}, got {lastToken} \[E102\]
-*   Unexpected end of program \[E103\]
-*   Expecting new line, got {lastToken} \[E104\]
-*   Expecting keyword, got {keyword} \[E106\]
-*   Cannot find label named {name} \[E107\]
-*   Assertion fault \[E108\]
-*   There is no handler for the CALL statement \[E109\]
-*   Collection: {collectionName} not found. \[E110\]
-*   Undeclared name {lex.Identifier} \[E111\]
-*   Undeclared variable {lex.Identifier} \[E112\]
-*   Unexpected token: {lastToken} in primary! \[E113\]
-*   FOREACH {collectionName} without corresponding ENDFOREACH {collectionName} statement \[E114\].
-*   Cannot jump to next token {tok} \[E115\]
-*   EOF found trying to jump to next token {tok} \[E116\]
-*   {name} is a function, cannot be declared as variable name \[E117\].
-*   CALL return's error: {subResult.errorText} \[E118\]
-*   SDATA collections supporting only the field name ITEM \[E119\].
-*   Collection for {name} is empty/out-of-ForEachLoop \[E120\].
-*   Found RETURN without corresponding GOSUB \[E121\]
-*   Expecting Value or Identifier, got {lastToken} \[E123\]
-*   {forbittenItem} not permitted. Use LET to assign the result value and use the variable \[E124\]
-*   Wrong number of arguments. Expected {argNo}. {syntax} \[E125\]
-*   Wrong argument(s) type. Check argument: {argNo}. {syntax} \[E126\]
-*   Wrong referred type. Expected: {expectedType}. {syntax} \[E127\]
-*   Request object error. An object expected but got null. \[E128\]
-*   {whatIsEmpty} is empty \[E129\]
-*   {whatIsOutOfRange} is out of range. {more} [E130]
-*   Inline IF cannot contain IF. Use AND instead. [E131]
-*   Internal error. {moreText} [E132]
-
-### Exceptions:
-
-*   Data adapter: ${adapter.name} exists. Cannot add more than once. \[X100\]
-*   Variable with name {name} does not exist. \[X101\]
-*   FATAL ERROR FOUND \[X002\]
-*   Found opening bracket but expected closing \[X003\]
-*   Found end of line but expected closing bracket \[X004\]
-*   Identifier inside brackets must contains a dot character \[X005\]
-*   Bracket Identifier cannot starts or ends with dot character \[X006\]
-*   Can only do unary operations on numbers. \[X007\]
-*   Unknown unary operator. \[X008\]
-*   Cannot do binop on strings(except +). \[X009\]
-*   Unknown binary operator. \[X010\]
-*   Cannot convert {fromType} to {toType}. \[X011\]
-*   FATAL Error ({source}). {text} \[X012\]
-
-**Errors from SQL Data Adapter**
-
-*   Unsupported data type {type} \[S001\]
-*   SQL() takes only one argument \[S002\]
-*   Name: {name} is missing from {cursorName} \[S003\]
+> See the error message in this [Language Reference Manual - Error Messages](Language-Reference,-Error-Messages)
 
 ***
 
