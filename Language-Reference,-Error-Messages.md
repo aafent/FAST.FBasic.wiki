@@ -21,7 +21,7 @@ The FBASIC system raises a comprehensive set of messages to help developers debu
 | E109 | There is no handler for the CALL statement | The system lacks the mechanism needed to execute an external `CALL`. |
 | E110 | Collection: {collectionName} not found. | A named collection intended for use (e.g., in a `FOREACH`) is not defined. |
 | E111 | Undeclared name {lex.Identifier} | An identifier (variable, collection, etc.) was used without being declared. |
-| E112 | Undeclared variable {lex.Identifier} | Specifically, a variable was used before it was properly defined or initialized. |
+| E112 | Undeclared entity({entityType}) {entity}. {moreText} [E112] | Specifically, an entit (eg variable, collection, etc) was used before it was properly defined or initialized. |
 | E113 | Unexpected token: {lastToken} in primary! | A syntax issue encountered while parsing a simple expression (a 'primary'). |
 | E114 | FOREACH {collectionName} without corresponding ENDFOREACH {collectionName} statement | A loop structure is unbalanced (missing the closing statement). |
 | E115 | Cannot jump to next token {tok} | An internal parser error when attempting to continue processing. |
