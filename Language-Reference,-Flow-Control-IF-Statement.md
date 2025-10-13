@@ -12,7 +12,7 @@ FBASIC supports two one forms for the `IF` statement, the **Incline Form** and t
 
 #### Inline Form
 
-> `IF expr THEN 1-STATEMENT 
+> IF expr THEN 1-STATEMENT 
 
 This form ensure one command execute if the expression is true. The inline form does not support ELSE statement. 
 
