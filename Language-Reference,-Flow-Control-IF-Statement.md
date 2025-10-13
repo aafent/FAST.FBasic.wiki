@@ -1,4 +1,3 @@
-
 ## FBASIC Flow Control: IF...THEN...ELSE...ENDIF
 
 The `IF` statement is fundamental for controlling the flow of program execution by allowing code to run only when a specified **condition** is true.
@@ -9,9 +8,32 @@ The `IF...THEN...ELSE...ENDIF` structure evaluates a boolean expression and exec
 
 ### Syntax
 
-FBASIC supports only one form for the `IF` statement, with the **Block Form** being highly recommended for structured code.
+FBASIC supports two one forms for the `IF` statement, the **Incline Form** and the **Block Form** where being highly recommended for structured code.
+
+#### Inline Form
+
+> `IF expr THEN 1-STATEMENT 
+
+This form ensure one command execute if the expression is true. The inline form does not support ELSE statement. 
 
 #### Block Form
+
+```basic
+IF expr THEN 
+   n-STATEMENTS
+ELSE
+   n-STATEMENTS
+ENDIF
+```
+
+`or`
+
+
+```basic
+IF expr THEN 
+   n-STATEMENTS
+ENDIF
+```
 
 This structure ensures all commands execute within a clearly defined block, adhering to the standard FBASIC format where the `THEN` is on the same line as the `IF` condition.
 
@@ -29,8 +51,6 @@ ENDIF
 ```
 * The **ELSE** block is optional.
 
-**NOTE:** Single line for (for signle command) it is not supported. Each IF should have a corresponding ENDIF statement.
-
 ### Behavior and Rules
 
 1. **Condition:** The `condition` must be an expression that evaluates to a numeric or boolean result (e.g., comparison operators like `=`, `<`, or `>`).
@@ -44,18 +64,20 @@ ENDIF
 
 ### Example 1
 
-This example demonstrates the block structure, checking a variable and executing different print commands based on the result.
+This example demonstrates the inline If statement and the block structure, checking a variable and executing different print commands based on the result.
 
 ```basic
 
 REM Define variables
 let score = 85
 
-IF score \> 90 THEN
+IF score > 90 THEN
    print "Grade: A"
 ELSE
    print "Grade: B or Lower"
 ENDIF
+
+if score < 30 print "Score is too low"
 
 ```
 
