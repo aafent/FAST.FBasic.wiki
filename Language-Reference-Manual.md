@@ -410,6 +410,7 @@ It is provided by the Library **FBasicStack**
 *   {whatIsEmpty} is empty \[E129\]
 *   {whatIsOutOfRange} is out of range. {more} [E130]
 *   Inline IF cannot contain IF. Use AND instead. [E131]
+*   Internal error. {moreText} [E132]
 
 ### Exceptions:
 
