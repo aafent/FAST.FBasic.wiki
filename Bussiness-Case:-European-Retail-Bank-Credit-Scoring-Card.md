@@ -1,3 +1,8 @@
+---
+
+**ATTENTION: This is an incomplete (yet) document. Checkit again in few hours/days**
+
+---
 
 # Bussiness Case: European Retail Bank Credit Scoring Card
 
@@ -65,7 +70,71 @@ The **Total Rank** is the sum of the ranks for all four factors. This total dete
 
 ## FBasic programs 
 
-## Score.bas
+### ScoreCard1.bas
+
+This sub-program defines the part of the score card with the weights (`Rank`) for the combination `Age` and `Payment History`
+In a real case it is very easy to constructed:
+* by a service reading a configuration table
+* by a diagram that visualize the decision table
+* by a business consultant or a business analyst in the current format. 
+
+```basic
+rem Scorecard:
+rem 
+rem Age, PaymentHistory, Rank
+
+dtrow SCard1, <22, 0, 10 ' PaymentHistory here is irrelevant  -10
+
+dtrow SCard1, 23:45, 0, 40
+dtrow SCard1, 23:45, 1, 25
+dtrow SCard1, 23:45, 2, 10
+dtrow SCard1, 23:45, >=3, 3
+
+dtrow SCard1, 46:65, 0, 30
+dtrow SCard1, 46:65, 1, 15
+dtrow SCard1, 46:65, 2, 7
+dtrow SCard1, 46:65, >=3, 0
+
+dtrow SCard1, >=66,0 , 3  ' PaymentHistory here is irrelevant  -3
+```
+
+### Score.bas
+
+This is the main program than getting the use inputs (`arguments`) and returning the final score 
+
+```basic
+
+rem Scorecard:
+rem 
+dtdim SCard1, 0, Age, PaymentHistory, Rank
+
+ ' Load the score cards
+chain "ScoreCard1.bas"
+
+'input birthday
+'input missedPayments
+let birthday="31-12-1970"
+let missedPayments=1
+
+let age=datediff("YEAR", birthday,date())
+LogInfo "Age:"+age
+
+DTFIND SCard1, Rank, score1, age, missedPayments
+
+Print "Score - Part1 : "+score1 
+
+
+
+```
+
+### C# Score method 
+
+```csharp
+
+
+```
+
+---
 
 
 
