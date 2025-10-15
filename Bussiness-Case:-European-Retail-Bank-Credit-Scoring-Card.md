@@ -19,6 +19,8 @@ The following four factors are used to assess client risk:
 This table assigns a **rank** (score) to each criterion. **Higher ranks** represent lower risk (more favourable to the bank).
 
 `if is younger than 22 yo the Score or this section is negative 10 (-10)`
+`if is over than 65 yo the Score or this section is negative 3 (-3)`
+
 
 | Scoring Factor | Value/Criterion | Rank (Points) if < 45 yo | Rank (Points) if > 45 yo |
 | :--- | :--- | :--- | :--- |
