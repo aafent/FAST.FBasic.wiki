@@ -126,18 +126,106 @@ Print "Score - Part1 : "+score1
 
 
 ```
+---
+
+### C# Scenario 
+
+This is the scenario orchestration for the business case.
+
+```csharp
+
+        public void Scenario()
+        {
+            Console.WriteLine("Business Case 1 - Credit Scoring");
+
+            DateTime dateOfBirth = new DateTime(1985, 5, 7);
+            int missedPayments = 2;
+
+            Console.WriteLine($"Date of Birth: {dateOfBirth:dd/MM/yyyy}");
+            Console.WriteLine($"Missed Payments: {missedPayments}");
+            Console.WriteLine();
+
+            int score= Score(dateOfBirth, missedPayments);
+
+            Console.WriteLine($"Score: {score}");
+
+        }
+```
+
+---
 
 ### C# Score method 
 
+The scoring method takes as arguments the parameters, and returns the final `score`
+
 ```csharp
+
+        public int Score(DateTime dateOfBirth, int missedPayments )
+        {
+            ArgumentsToInput args = new ArgumentsToInput(dateOfBirth, missedPayments);
+            var result = Run("score",args);
+            return result.value.ToInt();
+        }
+
+```
+
+### C# The Business Case Class
+
+The class invokes the FBASIC interpreter and contains the `Score` and `Scenario` methods. The `Scenario` method is used only to demonstrate the usage of the `Score` method. In a real-world scenario, a class like this might serve as the ancestor for all similar score-related methods.
+
+```csharp
+
+    using FAST.FBasicInterpreter;
+
+    internal class BusinessCase1
+    {
+        private readonly string programsFolder;
+
+        public BusinessCase1(string programsFolder)
+        {
+            this.programsFolder = programsFolder;
+        }   
+
+        // (v) Methods listed in separate block code 
+        // public void Scenario()
+        // public int Score(DateTime dateOfBirth, int missedPayments )
+        
+
+        protected ExecutionResult Run(string programName, ArgumentsToInput args=null)
+        {
+            var env= SetupExecutionEnvironment();
+            if (args != null)
+            {
+                env.inputHandler = () => args.GetNextArgumentAsInput();
+            }
+            var scoreProgram = File.ReadAllText(Directory.GetFiles(programsFolder, $"{programName}.bas").FirstOrDefault()!);
+            var interpreter = new Interpreter(env.installBuiltIns, scoreProgram);
+            env.SetupInterpreter(interpreter);
+            ExecutionResult result = interpreter.ExecWithResult();
+            if (result.hasError)
+            {
+                throw new Exception($"{result.errorText}\n{result.errorSourceLine}" );
+            }
+            return result;
+        }
+
+        protected ExecutionEnvironment SetupExecutionEnvironment()
+        {
+            ExecutionEnvironment env= new ExecutionEnvironment();
+
+            env.DefaultEnvironment();
+            env.callHandler = (name) => File.ReadAllText(Path.Combine(this.programsFolder, name)); 
+
+            env.AddLibrary(new FBasicDateFunctions());
+            env.AddLibrary(new FBasicDecisionTables());
+
+            return env;
+        }
 
 
 ```
 
 ---
-
-
-
 
 
 
