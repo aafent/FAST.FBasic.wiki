@@ -10,6 +10,19 @@
 The **DecisionTables** library provides functionality to implement and execute rule-based logic using tabular structures, known as Decision Tables. This allows complex, multi-factor decision-making (like credit scoring or rule engines) to be defined separately from the core program logic.
 
 -----
+## Quick Reference
+
+
+| Element  | Type      | Description              |
+| :------- | :-------- | :------------------------|
+| DTDIM    | Statement | Defines a Decision Table |
+| DTROW    | Statement | Add a row to the Decision Table |
+| DTFIND   | Statement | Search the Descition Table  |
+| DTMAPPER | Statement | Change the default way that mappping functions are working |
+| map()    | Function  | Performs a signle value mapping |
+| dtmap()  | Function  | performs a signle value mapping, defining the key and value factors | 
+| FOUND    | Variable  | Getting the value True or False after search and mapping statements and functions |
+ 
 
 ## Statements
 
@@ -19,8 +32,10 @@ Defines the structure of a new Decision Table, specifying its name, the default 
 
 #### Syntax
 
-```
-DTDIM name, not_found_Value,factor1[, factor2,] ... [,factorN]
+```basic
+
+DTDIM name, not_found_Value, factor1 [, factor2,] ... [,factorN]
+
 ```
 
 #### Parameters
@@ -31,7 +46,7 @@ The factors list defines the columns of the table. The last factor in the list i
 | :--- | :--- | :--- | :--- |
 | **`name`** | String Literal | The unique name of the Decision Table. | `SCard1` |
 | **`not_found_Value`** | Value | The default value to return if no rule (row) matches the query. | `0` |
-| **`[factor1]`...`[factorN]`** | Variable/Name | The column headers (factors) for the table. The last one is the result factor. | `Age, PaymentHistory, Rank` |
+| **`[factor1]`...`[factorN]`** | Identifier | The column headers (factors) for the table. The last one is the result factor. | `Age, PaymentHistory, Rank` |
 
 #### Example
 
@@ -47,7 +62,7 @@ Adds a single rule (row) to a previously defined Decision Table. The values are 
 
 #### Syntax
 
-```
+```basic
 DTROW name, factor1[, factor2,] ... [,factorN]
 ```
 
@@ -84,7 +99,7 @@ Executes a lookup against a defined Decision Table using a set of input values f
 
 #### Syntax
 
-```
+```basic
 DTFIND name, resultFactor, VariableForTheFoundValue, [factor1], [factor2], ..., [factorN]
 ```
 
@@ -110,7 +125,7 @@ Defines a Decision Table optimized for simple one-to-one mapping (lookup) where 
 
 #### Syntax
 
-```
+```basic
 DTMAPPER name, not_found_value, key_factor, value_factor
 ```
 
@@ -126,7 +141,7 @@ Performs a simple mapping lookup on a two-column Decision Table (key and value).
 
 #### Syntax
 
-```
+```basic
 map(DecTable,inValue)
 ```
 
@@ -140,7 +155,7 @@ Performs a mapping lookup on a general Decision Table. You explicitly name the c
 
 #### Syntax
 
-```
+```basic
 dtmap(DecTable,value,key_factor_name,value_factor_name)
 ```
 
