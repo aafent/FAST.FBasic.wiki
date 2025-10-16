@@ -1,8 +1,3 @@
----
-
-**ATTENTION: This is an incomplete (yet) document. Checkit again in few hours/days**
-
----
 
 # Bussiness Case: European Retail Bank Credit Scoring Card
 
@@ -311,7 +306,4 @@ The class invokes the FBASIC interpreter and contains the `Score` and `Scenario`
 
 ---
 
-
-
-xxx
 
