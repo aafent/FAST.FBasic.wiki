@@ -42,7 +42,7 @@ The FBASIC system raises a comprehensive set of messages to help developers debu
 | E131 | Inline IF cannot contain IF. Use AND instead. | A restriction on the complexity of conditional logic within an inline `IF` statement. |
 | E132 | Internal error. {moreText} | A catch-all for errors within the interpreter's internal logic that are not covered by other specific codes. |
 | E133 | {what} is already defined. {more} [E133] | The identifier or the item is already defined and cannot redefined. |
-| E134 | Square bracket [] notation error. {what} [E134] | Error parsing the notation in the Square brackets | 
+| E134 | Notation error. {what} [E134] | Error parsing the notation inside the Square brackets | 
 ---
 
 ## Exceptions
