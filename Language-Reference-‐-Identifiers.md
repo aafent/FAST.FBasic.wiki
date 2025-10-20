@@ -163,5 +163,11 @@ Illustrative examples include the mathematical constant `PI` exposed by the `FBa
 
 FBasic utilizes **special purpose variables** that serve dedicated functions within the program's execution flow. A primary example is **`RESULTVALUE`**, which acts as a versatile container for conveying a return value. Its value is set by the `RESULT` statement and can be retrieved from any point in the program. Importantly, `RESULTVALUE` facilitates the transfer of a result from a called subprogram (initiated by `CALL` or `CHAIN` statements) back to the calling program. Furthermore, its final value is automatically exposed within the **`ExecutionResult` structure** provided to the ultimate caller, the embedding C# host application.
 
+```basic
+RESULT 555
 
-//
+print RESULTVALUE 
+
+```
+Output will be: `555`
+
