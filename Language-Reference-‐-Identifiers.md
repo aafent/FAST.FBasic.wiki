@@ -98,8 +98,6 @@ LET anotherVar = entityName
 
 -----
 
-
-
 ### Variables
 
 A simple variable holds a single value (numeric or string) and is referenced solely by its unique identifier.
@@ -130,6 +128,8 @@ The **Square Bracket Reference** provides a specialized syntax for accessing com
 | `[col.column]` | Collections | References the value of a **column** in the collection. `column` can be a column name. |
 | `[arr.column(index)]` | Arrays | References the value of a specific **column** of an array at the specified **index**. This combines column naming with array indexing. The `column` can be a `Column Name` or a Number. The `index` can be a variable or a `number` |
 
+> Attention: the 2D array, has an unusal notation where the second index is before the first index. A memonic way to remeber it as `table->column->row` reference, where `table` is the `collection`, `column` is the `second index` (or name) and the `row` is the `first index`
+
 
 Arrays hold multiple values of the same type, accessed using a numeric **index enclosed in parentheses `()`**. Array indexes typically start at **1** (one). This is the standard BASIC array access method.
 
@@ -139,7 +139,7 @@ Arrays hold multiple values of the same type, accessed using a numeric **index e
 |                    | Get    | [collection.entity] | Read the value for entity or column `entity` from collection `collection` | print [C1.name] |
 | Static Collection  | Assign | SSET collection index value | A static collection is a form of general collections, but using the build-in library for collections, the SSET statment is performing the assignment. Attention to the syntax, does not use comma as argument separator. | `SSET C1 1 "XXX"` |
 |                    | Get    | [collection.Item] | Read the value from static collection `collection` | print [months.Item] |
-| Array              | Assign |  [array,index2(index1)] | Assign a value to 2D `array` having `index1` (number or name) and `index` as second dimension index (number or variable. Attension to the sequence of the indexes first the 2nd the in parenthesis the 1st. | LET [A1,1(2)]=1234.34 or LET[A1,Col3(index)="XX" |
+| Array              | Assign |  [array,index2(index1)] | Assign a value to 2D `array` having `index1` (number or name) and `index` as second dimension index (number or variable. Attension to the sequence of the indexes first the 2nd the in parenthesis the 1st. | LET [A1,1(2)]=1234.34 or LET [A1,Col3(index)]="XX" |
 |                    | Get    | [array,index2(index1)]  | Same syntax of Assign | print [arr2,Name(selectedRow)] |
 
 ---
