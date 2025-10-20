@@ -147,5 +147,21 @@ Arrays hold multiple values of the same type, accessed using a numeric **index e
 
 ---
 
+## Other Concepts 
+
+### Constants
+
+In **FBasic**, **Constants** represent a unique classification of **variables** distinguished by how their values are sourced. Unlike standard variables set directly within the FBasic program, a Constant's value is derived externally, typically from the **caller C# program** that hosts the interpreter, or implicitly by an internal **library, function, or statement** that affects its variable state. This mechanism provides the FBasic environment access to fixed or dynamically determined environmental values.
+
+As Constants are essentially common variables, the programmer **should avoid modifying their value** using any assignment statement, treating them as read-only identifiers to maintain the integrity of the external or library-defined value.
+
+Illustrative examples include the mathematical constant `PI` exposed by the `FBasicMathFunctions` library, and the flag `FOUND` whose status is managed by the `FBasicDecisionTables` library after a lookup operation.
+
+### Special Purpose Variables
+
+#### Variable RESULTVALUE
+
+FBasic utilizes **special purpose variables** that serve dedicated functions within the program's execution flow. A primary example is **`RESULTVALUE`**, which acts as a versatile container for conveying a return value. Its value is set by the `RESULT` statement and can be retrieved from any point in the program. Importantly, `RESULTVALUE` facilitates the transfer of a result from a called subprogram (initiated by `CALL` or `CHAIN` statements) back to the calling program. Furthermore, its final value is automatically exposed within the **`ExecutionResult` structure** provided to the ultimate caller, the embedding C# host application.
+
 
 //
