@@ -84,25 +84,25 @@ FBASIC provides dedicated statements and functions for advanced management of SD
 | Statement / Element | Purpose | Example |
 | :---- | :---- | :---- |
 | SSET collection index value | **Sets/updates** the value of an item at a specific, 1-based index in the SDATA collection. | SSET names 1 "Jim" |
-| SCNT("collection") | Function returns the **total number of elements** (count) currently stored in the SDATA collection. | print SCNT("names") |
+| ubound("collection") | Function returns the **total number of elements** (upper bound) currently stored in the SDATA collection. | print ubound("names") |
 | SCI("collection", index) | Function returns the **value** of the item at the specified 1-based index in the SDATA collection. | print SCI("names",1) |
 | [collection.Item] | An identifier with a special syntax used to reference the current fetched item's value. Need FETCH or FOREACH loop before use it. | [names.Item] |
 
 Special attention:
-* Function names for collections use capital (uppercase) letters (e.g., SCNT), which contradicts the convention for most other functions in FBASIC. Remember that statements are case-insensitive, but functions are case-sensitive.
+* Function names for collections use capital (uppercase) letters (e.g., SCI), which contradicts the convention for most other functions in FBASIC. Remember that statements are case-insensitive, but functions are case-sensitive. Exception is the ubound() that it is buildin basic function common for arrays, collections etc. 
 * The collection name passed to these functions is treated as a string value or variable, not an identifier. Therefore, a literal collection name must be enclosed in quotes.
 * In FBASIC most of the of statements have the arguments as space separted, and functions have them as comma separated. This happend to avoid parsing waste time
 
 
 
 
-**Example using SSET and SCNT():**
+**Example using SSET and ubound():**
 
 ```basic
 sdata scores 95  ' stores 95 at index 1  
 sdata scores 88  ' stores 88 at index 2
 
-let total = SCNT(scores)  
+let total = ubound(scores)  
 print "Total items: " + total  ' Prints 2
 
 SSET scores 2 90  ' Change value at index 2 from 88 to 90  
@@ -152,7 +152,7 @@ Cursor c1, "select top 20 id,name where type='S' from sysobjects order by name"
 
 
 
-**Note:** Functions and statements designed for **static collections** (e.g., `_SSET_`, `_SCNT()`, `_SCI()`, `[collection.Item]`) **do not apply** to **dynamic collections**. Attempting to use them on dynamic collections may result in **unpredictable behavior** or **errors**.
+**Note:** Functions and statements designed for **static collections** (e.g., `_SSET_`, `_ubound()`, `_SCI()`, `[collection.Item]`) **do not apply** to **dynamic collections**. Attempting to use them on dynamic collections may result in **unpredictable behavior** or **errors**.
 
 ---
 
