@@ -13,8 +13,7 @@ In this manual you can find the following chapters
 1. Comments
 1. Datatypes
 1. Functions
-1. Variables
-1. Collections
+1. [Variables - Arrays - Collections](Language-Reference-‐-Identifiers)
 1. Operators
 1. Libraries and Add-Ons  
     1\. String functions  
@@ -270,24 +269,6 @@ The native time format is the HH:MM:SS.FFF. As the FBASIC does not support date 
 | hour()      | hour(d)               | extracts the hours as an integer from a time variable. |
 | minute()    | minute(d)             | extracts the minutes as an integer from a time variable.  |
 | second()    | second(d)             | extracts the seconds as an integer from a time variable.  |
-
----
-
-### Variables
-
-*   RESULTVALUE _(for usage see statements: CALL, RESULT)_
-*   “ … ”  
-*   \[….\]
-
----
-
-### Collections
-
-FBASIC supports data consumption from static or dynamic collections that must be bound to the interpreter environment prior to program execution. The language facilitates this collection mechanism through a set of built-in statements, functions, and optional add-on libraries.
-
-
-> For further details, syntax of the statements, functions and examples see the **Chapter: [Language Reference - Collections](Language-Reference-Collections)**
-
 
 ---
 
