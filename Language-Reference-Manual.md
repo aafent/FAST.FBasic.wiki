@@ -177,12 +177,15 @@ In conclusion, FBASIC will consider the zero (0) numeric value as False, and any
 
 #### Built-ins functions:
 
-*   **str(n)**:, converts a numeric value to a string value
-*   **num(s)**:, converts a string value to a numeric value
-*   **abs(n)**:, the absolute value of a numeric value
-*   **min(n,n)**:, the minimum number between two
-*   **max(n,n)**:, the maximum number between two
-*   **Not(n)**:, If the underlying number is **not equal** to the value for true (1) return True, otherwise returns False (-1)
+| Function     | Description                                      |
+| :----------- | :----------------------------------------------- |
+| str(n)       | converts the numeric value `n` to a string value |
+| num(s)       | converts the string value `s` to a numeric value |
+| abs(n)       | the absolute value of the numeric value `n`      |
+| ubound("entity") | Function returns the **total number of elements** (upper bound) for the `entity` array, collection or other entities. |
+| min(n,n)     | the minimum number between the two numbers in the arguments |
+| max(n,n)     | the maximum number between the two numbers in the arguments |
+| not(n)       | If the underlying number is **not equal** to the value for true (1) return True, otherwise returns False (-1) |
 
 ---
 
