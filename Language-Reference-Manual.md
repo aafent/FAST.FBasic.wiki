@@ -34,6 +34,7 @@ In this manual you can find the following chapters
 *   [GOTO](Language-Reference,-Flow-Control-GOTO-Statement)
 *   [GOSUB … RETURN](Language-Reference,-Flow-Control-GOSUB-Statement)
 *   CALL
+*   CHAIN
 *   HALT or END
 *   RESULT
 
@@ -54,6 +55,7 @@ _Example:_
 > print RESULTVALUE
 > ```
 
+See more information about RESULT at [Chapter Identifiers - Special Purpose Variables - Variable RESULTVALUE](Language-Reference-‐-Identifiers)
 ### Loops
 
 *   FOR … TO … NEXT
