@@ -100,82 +100,25 @@ LET anotherVar = entityName
 
 
 
-
-
 ### Variables
 
 A simple variable holds a single value (numeric or string) and is referenced solely by its unique identifier.
 
 | Operation | Syntax | Example |
 | :--- | :--- | :--- |
-| **Set Value** | `variableName = value` | `TotalSales = 1500.25` |
-| **Read Value** | `expression` | `LET Margin = TotalSales * 0.1` |
-| **Print Value** | `PRINT variableName` | `PRINT TotalSales` |
+| **Set Value** | `LET variableName = value` | `TotalSales = 1500.25` |
+| **Set Expression** | `expression` | `LET Margin = TotalSales * 0.1` |
+| **Get Value** | `PRINT variableName` | `PRINT TotalSales` |
 
 ### Collections
 
-----
+In FBASIC, collections are fundamental data structures used to manage lists of values and result sets from data sources. While traditional single variables hold one value, collections allow a program to store and iterate over multiple related items efficiently. The two primary collection types referenced in the language are Static (or SDATA) and Dynamic (Fetchable). [For more information see the manual page about collections](Language-Reference-Collections)
 
-Got it. I will remove the section on Collections (Stack) from the previous reference and incorporate the new "Square Bracket Reference" rules for arrays and collections based on your notes. I'll also clarify the default index access.
+### Arrays
 
-Here is the revised reference page, focusing only on Variables and Array/Collection referencing:
+Based on your notes, here is the consolidated and enriched text detailing the foundation and referencing of arrays in FAST.FBasic:
 
-# Language Reference - Referencing Entities
-
------
-
-## Purpose
-
-Once an entity (Variable, Array, or Collection) is declared or created in **FAST.FBasic**, it can be referenced to either **read** its current value or **set/update** its value. This section details the syntax used for these read and assisgn operations, including standard (parentheses) and specialized (square bracket) access.
-
-## How to Use
-
-The fundamental syntax for manipulating the value of a non-statement entity is through the assignment statement, usually involving the `LET` keyword (or implicit assignment).
-
-### Setting a Value (Assign Operation)
-
-The syntax to store a new value into an entity is:
-
-```basic
-[LET] entityReference = valueOrExpression
-```
-
-| Element | Description |
-| :--- | :--- |
-| `[LET]` | The optional assignment keyword. |
-| `entityReference` | The **identifier** of the Variable, Array element, or Collection member being set (e.g., `A`, `Price(1)`, `[col.column]`). |
-| `=` | The assignment operator. |
-| `valueOrExpression` | A literal value, another entity's name, or the result of a mathematical or string expression. |
-
-### Reading a Value (Read Operation)
-
-To retrieve a value, the entity's reference is used as part of an expression:
-
-```basic
-PRINT entityReference
-LET anotherVar = entityReference
-```
-
------
-
-### Variables
-
-A simple variable holds a single value (numeric or string) and is referenced solely by its unique identifier.
-
-| Operation | Syntax | Example |
-| :--- | :--- | :--- |
-| **Set Value** | `variableName = value` | `TotalSales = 1500.25` |
-| **Read Value** | `expression` | `LET Margin = TotalSales * 0.1` |
-| **Print Value** | `PRINT variableName` | `PRINT TotalSales` |
-
-### Arrays (Parentheses Reference)
-
-Arrays hold multiple values of the same type, accessed using a numeric **index enclosed in parentheses `()`**. Array indexes typically start at **1** (one). This is the standard BASIC array access method.
-
-| Operation | Syntax | Description | Example |
-| :--- | :--- | :--- | :--- |
-| **Set Value** | `arrayName(index) = value` | Assigns value to the element at `index`. | `Price(2) = 19.99` |
-| **Read Value** | `arrayName(index)` | Retrieves the value at `index`. | `LET Sum = Price(1) + Price(2)` |
+Arrays are a core, **1-based** feature of the **FAST.FBasic** interpreter, where the first element is always at index **one (1)**. Though built-in, they are inert until an external **Library** (like `FBasic2DArrays`) initializes and defines their behavior. Internally, the interpreter models arrays as **2D Jagged Arrays** (an array of arrays), where the first index acts as the **Row (Y-Axis)** and the second as the **Column (X-Axis)**. While the primary index is strictly numeric, the secondary (column) index can be accessed either numerically or by a **ColumnName** (a mnemonic name specified by the array's creator, which might be a Library or a C# host program). Referencing elements is achieved through the standard **Parentheses `()`** notation (e.g., `array(index)`) or the specialized **Square Bracket `[]`** notation (e.g., `[arr.column(index)]`), with the built-in function `UBOUND(arrayName)` providing the total Row count (length).
 
 ### Square Bracket Reference `[]` (Advanced Access)
 
@@ -183,40 +126,23 @@ The **Square Bracket Reference** provides a specialized syntax for accessing com
 
 | Syntax | Applies to | Description |
 | :--- | :--- | :--- |
-| `[col.Item]` | Static Collections (`SDIM`) | References the value of the **current item** in the static collection. |
-| `[col.column]` | Collections / Arrays | References the value of a **column** in the collection or array. `column` can be a column name or a numeric index. |
-| `[arr.column(index)]` | Arrays | References the value of a specific **column** of an array at the specified **index**. This combines column naming with array indexing. |
-
------
-
-### Examples
-
-```basic
-REM Example 1: Variables and Standard Array Access
-LET A = 10
-DIM Price(10)
-
-Price(1) = 9.99
-LET Sum = Price(1) + A
-
-PRINT "Total="; Sum
-' Output: Total=19.99
-
-REM Example 2: Square Bracket Collection/Column Access
-REM Assume a Collection 'ClientData' with a column 'FirstName'
-LET Name = [ClientData.FirstName]
-PRINT Name
-
-REM Example 3: Square Bracket Array Column Access
-REM Assume an Array 'Trades' with a column 'Quantity'
-Trades(5) = 100 
-' Standard array write (index 5) - assuming 'Quantity' is the default column
-
-LET Qty = [Trades.Quantity(5)]
-PRINT "Quantity at index 5: "; Qty
-' Output: Quantity at index 5: 100
-```
+| `[col.Item]` | Static Collections (also known as `SDIM`) | References the value of the **current item** in the static collection. The keyword `Item` can be in any case |
+| `[col.column]` | Collections | References the value of a **column** in the collection. `column` can be a column name. |
+| `[arr.column(index)]` | Arrays | References the value of a specific **column** of an array at the specified **index**. This combines column naming with array indexing. The `column` can be a `Column Name` or a Number. The `index` can be a variable or a `number` |
 
 
+Arrays hold multiple values of the same type, accessed using a numeric **index enclosed in parentheses `()`**. Array indexes typically start at **1** (one). This is the standard BASIC array access method.
 
-----
+| Entity | Operation          | Syntax | Description | Example |
+| :----- | :----------------- | :----- | :---------- | :------ | 
+| Collections        | Assign | N/A  | To assign value in a collection it is not applicable directly. The to collection's item |  | 
+|                    | Get    | [collection.entity] | Read the value for entity or column `entity` from collection `collection` | print [C1.name] |
+| Static Collection  | Assign | SSET collection index value | A static collection is a form of general collections, but using the build-in library for collections, the SSET statment is performing the assignment. Attention to the syntax, does not use comma as argument separator. | `SSET C1 1 "XXX"` |
+|                    | Get    | [collection.Item] | Read the value from static collection `collection` | print [months.Item] |
+| Array              | Assign |  [array,index2(index1)] | Assign a value to 2D `array` having `index1` (number or name) and `index` as second dimension index (number or variable. Attension to the sequence of the indexes first the 2nd the in parenthesis the 1st. | LET [A1,1(2)]=1234.34 or LET[A1,Col3(index)="XX" |
+|                    | Get    | [array,index2(index1)]  | Same syntax of Assign | print [arr2,Name(selectedRow)] |
+
+---
+
+
+//
