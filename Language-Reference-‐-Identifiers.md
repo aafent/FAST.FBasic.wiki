@@ -110,7 +110,10 @@ A simple variable holds a single value (numeric or string) and is referenced sol
 
 ### Collections
 
-In FBASIC, collections are fundamental data structures used to manage lists of values and result sets from data sources. While traditional single variables hold one value, collections allow a program to store and iterate over multiple related items efficiently. The two primary collection types referenced in the language are Static (or SDATA) and Dynamic (Fetchable). [For more information see the manual page about collections](Language-Reference-Collections)
+In FBASIC,  supports data consumption from static or dynamic collections that must be bound to the interpreter environment prior to program execution. The language facilitates this collection mechanism through a set of built-in statements, functions, and optional add-on libraries. **Collections **are fundamental data structures used to manage lists of values and result sets from data sources. While traditional single variables hold one value, collections allow a program to store and iterate over multiple related items efficiently. The two primary collection types referenced in the language are Static (or SDATA) and Dynamic (Fetchable). Static collections is a type of signle dimension array but not only.  
+
+> For further details, syntax of the statements, functions and examples see the **Chapter: [Language Reference - Collections](Language-Reference-Collections)**
+
 
 ### Arrays
 
