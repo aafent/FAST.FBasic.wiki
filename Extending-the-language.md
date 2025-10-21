@@ -89,6 +89,6 @@ There are seven (7) steps to add a new statement to the FBASIC Core interpreter 
     to code how the statement works.
 3.  Edit **Token.cs** and add a new value to enumeration: _Token_
 4.  Edt **Lexer.cs** find the _GetToken()_ and add a _CASE_ to the long _SWITCH_ converting the _MYSTATEMENT_ to token.
-5.  In the **Lexer.cs** find the _isStatement()_ and add _CASE_ to the _SWITCH_ if the added token is statement.
+5.  In the **InterpreterHelper.cs**  (`Project: FAST.FBasic.LibraryToolkit`) find the _isStatement()_ and add _CASE_ to the _SWITCH_ if the added token is statement.
 6.  Edit code file  **interpreter\_Elements.cs** and at method _Statement()_ add a _CASE_ to the long _SWITCH_ to map the Token with the implementing method
 7.  Add entry for the new statement to **FBasicManual.md**
