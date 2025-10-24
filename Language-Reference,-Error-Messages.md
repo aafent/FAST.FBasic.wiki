@@ -18,7 +18,7 @@ The FBASIC system raises a comprehensive set of messages to help developers debu
 | E106 | Expecting keyword, got {keyword} | The wrong keyword was used in a specific context. |
 | E107 | Cannot find label named {name} | A target for a `GOTO` or `GOSUB` statement does not exist in the program. |
 | E108 | Assertion fault | An internal consistency check within the FBASIC engine failed. |
-| E109 | There is no handler for the CALL statement | The system lacks the mechanism needed to execute an external `CALL`. |
+| E109 | There is no File Handler Installed. {more} [E109] | The system lacks the mechanism needed to gain file access. |
 | E110 | Collection: {collectionName} not found. | A named collection intended for use (e.g., in a `FOREACH`) is not defined. |
 | E111 | Undeclared name {lex.Identifier} | An identifier (variable, collection, etc.) was used without being declared. |
 | E112 | Undeclared entity({entityType}) {entity}. {moreText} [E112] | Specifically, an entit (eg variable, collection, etc) was used before it was properly defined or initialized. |
