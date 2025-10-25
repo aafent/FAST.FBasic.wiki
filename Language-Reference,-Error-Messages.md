@@ -76,3 +76,4 @@ This is a specialized category of errors (prefixed with 'S') raised by the compo
 | S001 | Unsupported data type {type} | The SQL adapter encountered a data type that it is not programmed to handle or map to an FBASIC type. |
 | S002 | SQL() takes only one argument | The built-in function for executing SQL commands was called with too many or too few arguments (it expects the SQL string as a single argument). |
 | S003 | Name: {name} is missing from {cursorName} | A required column name was not found in the result set (cursor) returned by the database query. |
+| S004 | All names for {cursorName} are missing. Requested is: {name} | The cursor cannot report the column names, maybe is not opened. Check for SQL errors |  
