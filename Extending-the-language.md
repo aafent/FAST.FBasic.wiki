@@ -43,6 +43,36 @@ Interpreter interp = new();
 interp.AddLibrary(new FBasicStringFunctions());
 ```
 
+### Use the FAST.FBasic.LibraryToolKit package
+
+The FAST.FBasic Library Toolkit is your gateway to extending the FAST.FBasic programming language with your own libraries composed of new statements and functions. If you want to augment FAST.FBasic's capabilities and tailor the language environment to your specific needs, this Toolkit provides a streamlined, modular framework to author, package, and distribute your customized libraries.
+
+With the FAST.FBasic Library Toolkit, you can implement and integrate your own language extensions—be it new text processing commands, data manipulation routines, decision logic components, or any specialized functionality—directly into the FAST.FBasic ecosystem. This allows you to elevate FAST.FBasic well beyond its core features, adapting it seamlessly to your projects and workflows.
+
+The Toolkit is designed with developer convenience and flexibility in mind. It facilitates the creation of self-contained libraries that expose new statements and functions, making them available to all FAST.FBasic-powered environments once installed. This means you can write high-level, domain-specific language extensions without modifying the core interpreter or compiler code.
+
+Getting started is straightforward. The Library Toolkit is distributed as a NuGet package, making installation into your development environment quick and simple. Once installed, you can begin authoring libraries immediately, leveraging comprehensive support tools and templates that guide you through defining syntax, implementing execution logic, and integrating with FAST.FBasic’s runtime.
+
+Key features of the Toolkit include:
+
+- **Modular Architecture:** Author multiple independent libraries or combine them for layered functionality.
+- **Custom Statement and Function Support:** Easily define new language constructs with flexible syntax and semantics.
+- **Runtime Integration:** Plug your libraries directly into the FAST.FBasic interpreter for instant availability.
+- **Extensibility:** Encourage continual library improvement and expansion as your application demands evolve.
+- **Documentation and Samples:** Benefit from detailed guides and example code to accelerate development.
+
+By using this Toolkit, developers create personalized language environments tailored exactly to their domain, enhancing productivity and reducing the need for external tooling or workaround scripts.
+
+In essence, if you have the ambition to customize and grow the FAST.FBasic language beyond its initial scope, the FAST.FBasic Library Toolkit is your essential starting point. Download the NuGet package today, and start creating powerful, reusable libraries that empower you and your teams with bespoke programming capabilities in a well-supported, professional framework.
+
+This Toolkit embodies the spirit of modularity and community-based language evolution, fostering an ecosystem where FAST.FBasic continuously adapts to new challenges, propelled by contributions from developers like you.
+
+Embrace the opportunity to extend FAST.FBasic—use the FAST.FBasic Library Toolkit to bring your ideas to life in code and expand the horizon of what this language can do for you.
+
+[For more information about the ToolKit package](https://github.com/aafent/FAST.FBasic/blob/main/FAST.FBasic.LibraryToolkit/README.md)
+
+***
+
 ### Adding before program interpretation
 
 Before a program execution, the developer has the ability to add Variables with values, Statements and Functions. 
