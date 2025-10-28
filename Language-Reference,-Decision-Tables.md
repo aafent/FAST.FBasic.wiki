@@ -83,7 +83,7 @@ DTROW name, factor1[, factor2,] ... [,factorN]
 | **Specific Value** | Matches a single exact number. | `0` |
 | **Range** | Matches any value within a closed range (inclusive). | `23:45` (Matches 23 to 45) |
 | **Greater Than/Equal** | Matches any value greater than or equal to. | `>=3` |
-| **Less Than/Equal** | Matches any value less than or equal to. | `<22` |
+| **Less Than/Equal** | Matches any value less than or equal to. | `<22` or `=<13` |
 | **Wildcard** | Matches any value (implicitly used if a factor is irrelevant). | `*` (or any single value if the `DTFIND` value is ignored) |
 
 #### Example
