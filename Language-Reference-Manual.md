@@ -309,12 +309,24 @@ assert 9 = 3 ^ 2</code></pre></blockquote></td></tr><tr><td>Arithmetic Operation
 
 Libraries are add-ons to the main FBASIC Interpreter that provide **functions**, **statements**, and **variables** (or **constants**). You can only enable a library during the interpreter's initialization, before you run the FBASIC program. Implementing a library is incredibly easy; refer to the how-to manual for more information.
 
-*   **Buildins Libray:** contains the very basic functions are available to the FBASIC programing language, without the need to enable it. There is switch that the developer can disable that code.
-*   **Buildins Collections Library:**  contains the very basic functions and statements for collections manipulation. It is enabled by default but the developer can disable that code.
-*   **Strings Library:** The name of this library is: _FBasicStringFunctions_ and for further information see the _Functions_ section of this document.
-*   **Mathematical Library:** The name of this library is: _FBasicMathFunctions_ and for further information see the _Functions_ section of this document.
-*   **Date and Time Library:** The name of this library is: _FBasicDateFunctions_ and for further information see the _Functions_ section of this document.
-*   **Events Triggering Library:** The name this library is: _FBasicEvents_ (see below for further information)
+| Library       | Description |
+|:--------------|:------------------------------------------------------------------------------|
+| Buildins      | contains the very basic functions are available to the FBASIC programing language, without the need to enable it. There is switch that the developer can disable that code. |
+| Buildins Collections | contains the very basic functions and statements for collections manipulation. It is enabled by default but the developer can disable that code. |
+| Strings       | The name of this library is: `FBasicStringFunctions` and for further information see the _Functions_ section of this document. |
+| Mathematical  | The name of this library is: `FBasicMathFunctions` and for further information see the _Functions_ section of this document.   |
+| Date & Time   | The name of this library is: `FBasicDateFunctions` and for further information see the _Functions_ section of this document.   |
+| Events Triggering | The name this library is: `FBasicEvents` (see below for further information) |
+| 2D Arrays      | Library `FBasic2DArrays` used to implement the basic functions of the 2D named arrays. |
+| Decision Tables | Library `FBasicDecisionTables` used to implement decision tables and decision support functionallity | 
+| Json          | Library `FBasicJsonLibrary` implements the Json functionallity for the FBasic interpreter |
+| SQLDataAdapter | Library `FBasicSQLDataAdapter` used to access SQL databases via a ADO connection |
+| Stack         | For enchance the FBasic program with stack functions use the `FBasicStack` library |
+| Streams       | The powerfull streams are enpowering the FBasic by using the library `FBasicStreams` | 
+| Text Replacer | Library `FBasicTextReplacer` offering the basic functions for text templating and replaceing | 
+| Word Templating | Used for advnaced Word templating. To use it install the nuget package `FAST.FBasicTemplatingLibrary` and then add the library `FBasicTemplatingLibrary` | 
+
+
 
 ---
 
