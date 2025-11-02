@@ -1,4 +1,4 @@
-## Bussiness Case ‐ Word with List of Customers 
+## Bussiness Case ‐ MS-Word with List of Customers 
 
 Compnay ACME SA requires the capability to **generate standardized customer reports** in the Microsoft Word format. This is the Business Requirement for a Standardized Customer Report Generation.
 
