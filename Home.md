@@ -11,7 +11,7 @@ In today’s rapidly evolving digital landscape, enterprises are confronted with
 ### Business Cases
 
 * [Bussiness Case: European Retail Bank Credit Scoring Card](Bussiness-Case-‐-European-Retail-Bank-Credit-Scoring-Card)
-* [Bussiness Case: Word with List of Customers](Bussiness-Case-‐-Word-with-List-of-Customers)
+* [Bussiness Case: MS-Word with List of Customers](Bussiness-Case-‐-MS‐Word-with-List-of-Customers)
 
 ### Technical Documents 
 Technical documentation is the blueprint for understanding and utilizing any complex system, and a programming language is no exception. This chapter serves as your guide to exploring FBASIC beyond its basic syntax. We'll delve into technical articles designed to illuminate the language's nuances and advanced features.   Our primary focus is on how FBASIC can be effectively embedded into diverse applications. Mastering this aspect is crucial for developers seeking to leverage FBASIC's power for specialized, integrated functionality. Prepare to enhance your programming toolkit with a comprehensive understanding of FBASIC's deeper capabilities and practical application within larger systems.
