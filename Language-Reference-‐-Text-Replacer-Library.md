@@ -93,6 +93,10 @@ Remove all duplicate characters are white spaces (such as space,tab, newline etc
 White space is any character that used as spacer or line changer. This explicitly includes: Space, Tab, New-line, Carriage return, Form feed and Vertical tab.
 Returns the input string after removing all the doublicates. 
 
+Example:
+```basic
+print len(singlewhite(outtext))+" characters signle white spaces."
+```
 
 ### words(s, minWordSize)
 Counts the number of words in string `s` that are at least `minWordSize` characters long.
