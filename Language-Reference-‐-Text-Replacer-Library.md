@@ -88,6 +88,12 @@ Example:
 pcase("text") -> "Text"
 ```
 
+### singlewhite(string) 
+Remove all duplicate characters are white spaces (such as space,tab, newline etc). A typical usage is to shorten a string when the lines and spaces are not necessary (for example prompts to AI). 
+White space is any character that used as spacer or line changer. This explicitly includes: Space, Tab, New-line, Carriage return, Form feed and Vertical tab.
+Returns the input string after removing all the doublicates. 
+
+
 ### words(s, minWordSize)
 Counts the number of words in string `s` that are at least `minWordSize` characters long.
 - If the string is empty, returns 0.
@@ -147,6 +153,9 @@ print outtext
 print words(outtext,1)+" Words in total"
 print words(outtext,2)+" Words > than 2 characters in length"
 print words(outtext,4)+" Words > than 4 characters in length"
+
+print len(outtext)+" Characters in length ";
+print len(singlewhite(outtext))+" characters signle white spaces."
 
 halt
 
