@@ -232,19 +232,20 @@ Example:
 
 The format specifier string consists of optional parameters separated by commas. These modifiers control the appearance, alignment, and type formatting of the substituted value.
 
-| Modifier | Description                                                      | Example Use                 |
-|----------|------------------------------------------------------------------|-----------------------------|
-| `min,max`| Minimum and maximum width of the substituted value.             | `{name:10,20}`              |
-| `U`      | Convert entire output to uppercase.                              | `{name:U}`                  |
-| `L`      | Convert entire output to lowercase.                              | `{name:L}`                  |
-| `P`      | Proper (title) case: first letter uppercase, rest lowercase.    | `{name:P}`                  |
-| `T`      | Trim spaces from both ends of the substituted value.            | `{name:T}`                  |
-| `c`      | Format a numeric value as currency using current thread culture.| `{amount:c}`                |
-| `N`      | Format numeric value with thousand separator and decimal point. | `{number:N}`                |
-| `0`      | Use '0' as left padding character instead of space.             | `{name:10,20,0}`            |
-| `r`      | Alignment specifier – right alignment if single ‘r’.            | `{name:10,20,r}`            |
-| `l`      | Alignment specifier – left alignment.                            | `{name:10,20,l}`            |
-| `lr`     | Alignment specifier – center alignment (both left and right).   | `{name:10,20,lr}`           |
+| Modifier | Description                                                      | Example Use                 | Input value   | Output          |
+|----------|------------------------------------------------------------------|-----------------------------|---------------|-----------------|
+| `min,max`| Minimum and maximum width of the substituted value.              | `{name:10,20}`              | Earl Alexander Frederick | Earl Alexander Frede |
+| `U`      | Convert entire output to uppercase.                              | `{name:U}`                  | Alexandra     | ALEXANDRA       |
+| `L`      | Convert entire output to lowercase.                              | `{name:L}`                  | ALEXANDRA     | alexandra       |
+| `P`      | Proper (title) case: first letter uppercase, rest lowercase.     | `{name:P}`                  | george        | George          |
+| `T`      | Trim spaces from both ends of the substituted value.             | `{name:T}`                  |     ABCD      | ABCD            |
+| `c`      | Format a numeric value as currency using current thread culture. | `{amount:c}`                | 134123.4      | 134.123,40      |
+| `N`      | Format numeric value with thousand separator and decimal point.  | `{number:N}`                | 134123.4      | 134,123.40      |
+| `0`      | Use '0' as left padding character instead of space.              | `{name:10,20,0}`            | 2134.4        | 0000002134.4    |
+| `D`      | Change the native date format YYYY-MM-DD to european style DD-MM-YYYY | `{today:D}`            | 2025-11-30    | 30-11-2025      |
+| `r`      | Alignment specifier – right alignment if single ‘r’.             | `{name:5,10,r}`             | ABC           |       ABC       |  
+| `l`      | Alignment specifier – left alignment.                            | `{name:10,20,l}`            | ABC           | ABC             | 
+| `lr`     | Alignment specifier – center alignment (both left and right).    | `{name:10,20,lr}`           | ABC           |      ABC        |
 
 ***
 
