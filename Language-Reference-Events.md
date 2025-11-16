@@ -4,6 +4,10 @@ The FBasic standard interpreter does not provide event triggering or handling on
 
 ### Statements:
 
+#### **Error**
+
+Use this statement to raise a user runtime error. The syntax is: `ERROR RESULTVALUE, error_message`. The RESULTVALUE is the same result value that can be defined the `RESULT` statement and the `error_message` is the message that will see the user at runtime.
+
 #### **RaiseEvent**
 
 The syntax for the **RaiseEvent** statement  is used to trigger a custom event. The event does not need to has been previously declared but to activate it and make sense a handler has to been installed before the run of the FBasic program.
