@@ -10,6 +10,7 @@ The FBASIC system raises a comprehensive set of messages to help developers debu
 
 | Code | Error Message Template | Description |
 | :--- | :--- | :--- |
+| E001 |      | This is a user defined error message. Programmer can raise it using the `ERROR` statement of the [Event's Library](Language-Reference-Events) |
 | E100 | The Request For Object Handler is not installed ({context},{group},{name}) | A required component for fetching a specified object is missing or not available. |
 | E101 | Cannot get object for: ({context},{group},{name}) | The system failed to retrieve the requested object, even if the handler is present. |
 | E102 | Expecting {tok}, got {lastToken} | A **syntax error** where the parser expected a specific token (e.g., keyword, identifier, separator) but found something else. |
