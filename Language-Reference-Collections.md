@@ -131,8 +131,11 @@ Each of the libraries offering Dynamic Data Collection functionallity, implement
 | CURSOR collection, sql_statment | Declare a SQL cursor for a data retrival command (eg SELECT) | cursor DATA1, "select top 20 id,name from friends order by name" |
 | RETRIEVE array_name, NEW\|APPEND, number\|*, SQL Data retrieval statement | Used to retrieve rows and place them in an array | RETRIEVE Cust, NEW, 1, "Select Name,Email,City from Customers" |
 
+** ATTENTION **
 
-**Attention:** In contradiction with some of the FBASIC's statements, _CURSOR_ syntax needs comma (,) after the collection name.
+>`RETRIEVE` statement uses Array to store the retrieved variables, but it is using the Lazy Initialization pattern. That means that the actual data and the SQL statements against the database will not fired durring the RETRIEVE Statement but later when and if another point of the code will request a value from this array (array_name). In some rare cases, this design can lead to runtime errors that are raised not at the point of the array's declaration and the root cause of such an error can sometimes be difficult to trace or non-obvious.
+
+>In contradiction with some of the FBASIC's statements, _CURSOR_ syntax needs comma (,) after the collection name.
 
 **Example:**
 
