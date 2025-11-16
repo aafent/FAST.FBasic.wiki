@@ -19,7 +19,7 @@ In this manual you can find the following chapters
     1\. String functions  
     2\. Mathematical functions  
     3\. Date and Time functions   
-    4\. SQL Data provider  
+    4\. [SQL Data provider (see Language Reference Collections)](Language-Reference-Collections)  
     5\. Events triggering  
     6\. Placeholder Replacer  
     7\. Stack Library
