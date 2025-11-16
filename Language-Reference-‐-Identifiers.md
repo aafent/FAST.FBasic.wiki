@@ -117,9 +117,10 @@ In FBASIC,  supports data consumption from static or dynamic collections that mu
 
 ### Arrays
 
-Based on your notes, here is the consolidated and enriched text detailing the foundation and referencing of arrays in FAST.FBasic:
-
 Arrays are a core, **1-based** feature of the **FAST.FBasic** interpreter, where the first element is always at index **one (1)**. Though built-in, they are inert until an external **Library** (like `FBasic2DArrays`) initializes and defines their behavior. Internally, the interpreter models arrays as **2D Jagged Arrays** (an array of arrays), where the first index acts as the **Row (Y-Axis)** and the second as the **Column (X-Axis)**. While the primary index is strictly numeric, the secondary (column) index can be accessed either numerically or by a **ColumnName** (a mnemonic name specified by the array's creator, which might be a Library or a C# host program). Referencing elements is achieved through the standard **Parentheses `()`** notation (e.g., `array(index)`) or the specialized **Square Bracket `[]`** notation (e.g., `[arr.column(index)]`), with the built-in function `UBOUND(arrayName)` providing the total Row count (length).
+
+Arrays in FBasic are designed to support a Lazy Initialization pattern. In some rare cases, this design can lead to runtime errors that are raised not at the point of the array's declaration, but at the moment of its first use (i.e., when its size is determined and memory is allocated). Given that many libraries utilize arrays, the root cause of such an error can sometimes be difficult to trace or non-obvious. A good example of Lazy use of the arrays is the RETRIEVE statement. 
+
 
 ### Square Bracket Reference `[]` (Advanced Access)
 
