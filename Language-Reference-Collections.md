@@ -120,7 +120,7 @@ With the package as addons are avaiable the following FBASIC Libraries:
 > * **FBasicSQLDataAdapter**, where provide access to fetchable SQL Statements, is a special type of collection that acts as a wrapper for external data sources, most of the cases SQL results. It is designed for efficient, record-by-record retrieval of data without loading the entire dataset into memory at once.
 > * 
 
-Each of the libraries offering Dynamic Data Collection functionallity, implements its own statements to declare the fetchable data. The buildin _FBasicSQLDataAdapter_ is using the statement _*CURSOR*_ where it is included into current documentation.  
+Each of the libraries offering Dynamic Data Collection functionallity, implements its own statements to declare the fetchable data. The buildin _FBasicSQLDataAdapter_ is using the statements _*CURSOR*_ and _*RETRIEVE*_ where they are included into current documentation.  
 
 ### 2.1\. Library: _FBasicSQLDataAdapter_
 
@@ -128,9 +128,11 @@ Each of the libraries offering Dynamic Data Collection functionallity, implement
 
 | Statement / Element | Purpose | Example |
 | :---- | :---- | :---- |
-| CURSOR collection, sql_statment | Declare a SQL cursor for a data retrival command (eg SELECT) | cursor DATA1, "select top 20 id,name from friends order by name" | 
+| CURSOR collection, sql_statment | Declare a SQL cursor for a data retrival command (eg SELECT) | cursor DATA1, "select top 20 id,name from friends order by name" |
+| RETRIEVE array_name, NEW\|APPEND, number\|*, SQL Data retrieval statement | Used to retrieve rows and place them in an array | RETRIEVE Cust, NEW, 1, "Select Name,Email,City from Customers" |
 
-**Attention:** In contradiction with most of the FBASIC's statements, _CURSOR_ syntax needs comma (,) after the collection name.
+
+**Attention:** In contradiction with some of the FBASIC's statements, _CURSOR_ syntax needs comma (,) after the collection name.
 
 **Example:**
 
