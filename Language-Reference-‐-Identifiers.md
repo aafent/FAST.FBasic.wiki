@@ -142,8 +142,8 @@ Arrays hold multiple values of the same type, accessed using a numeric **index e
 |                    | Get    | [collection.entity] | Read the value for entity or column `entity` from collection `collection` | print [C1.name] |
 | Static Collection  | Assign | SSET collection index value | A static collection is a form of general collections, but using the build-in library for collections, the SSET statment is performing the assignment. Attention to the syntax, does not use comma as argument separator. | `SSET C1 1 "XXX"` |
 |                    | Get    | [collection.Item] | Read the value from static collection `collection` | print [months.Item] |
-| Array              | Assign |  [array,index2(index1)] | Assign a value to 2D `array` having `index1` (number or name) and `index` as second dimension index (number or variable. Attension to the sequence of the indexes first the 2nd the in parenthesis the 1st. | LET [A1,1(2)]=1234.34 or LET [A1,Col3(index)]="XX" |
-|                    | Get    | [array,index2(index1)]  | Same syntax of Assign | print [arr2,Name(selectedRow)] |
+| Array              | Assign |  [array.index2(index1)] | Assign a value to 2D `array` having `index1` (number or name) and `index` as second dimension index (number or variable. Attension to the sequence of the indexes first the 2nd the in parenthesis the 1st. | LET [A1.1(2)]=1234.34 or LET [A1.Col3(index)]="XX" |
+|                    | Get    | [array.index2(index1)]  | Same syntax of Assign | print [arr2.Name(selectedRow)] |
 
 ---
 
