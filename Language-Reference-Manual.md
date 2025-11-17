@@ -20,12 +20,14 @@ In this manual you can find the following chapters
     2\. Mathematical functions  
     3\. Date and Time functions   
     4\. [SQL Data provider (see Language Reference Collections)](Language-Reference-Collections)  
-    5\. Events triggering  
-    6\. [Text (Placeholder) Replacer](Language-Reference-‐-Text-Replacer-Library)
-
-    7\. Stack Library
-
-    8\. [Artificial intelligence (AI) Chat Library](Language-Reference-‐-AI-Chat-Library)
+    5\. [Events triggering](Language-Reference-Events)      
+    6\. [Text (Placeholder) Replacer](Language-Reference-‐-Text-Replacer-Library)   
+    7\. [Stack Library](Language-Reference-Stack-Library)   
+    8\. [Artificial intelligence (AI) Chat Library](Language-Reference-‐-AI-Chat-Library)    
+    9\. [Events Library](Language-Reference-Events)   
+   10\. [Json Library](Language-Reference-‐-Json-Library)   
+   11\. [Streams Library](Language-Reference-‐-Streams-Library)   
+   12\. [Decision Tables](Language-Reference,-Decision-Tables)  
 
 
 12.  Handlers
