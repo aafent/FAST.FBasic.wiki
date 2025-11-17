@@ -21,7 +21,7 @@ In this manual you can find the following chapters
     3\. Date and Time functions   
     4\. [SQL Data provider (see Language Reference Collections)](Language-Reference-Collections)  
     5\. Events triggering  
-    6\. Placeholder Replacer  
+    6\. [Text (Placeholder) Replacer](Language-Reference-‐-Text-Replacer-Library)
     7\. Stack Library
 
 12.  Handlers
@@ -347,15 +347,7 @@ It is provided by the Library **FBasicEvents** and for further details see the d
 Placeholder Replacer implements the low level functionality is necessary to substitute placeholders in a string with value of identifiers (variables or collections).  
 It is provided by the Library **FBasicTextReplacer**
 
-Available statements are:
-|Statement|Description|
-|---|---|
-|**PHGOSUB variable \[ELSE label\]**|variable contains as value a label to GOSUB to, if the label does not exists, then the flow will GOSUB to the ELSE label.  |
-|**PHREPLACE intext outtext** | Perform a text replace to the intext giving the replaced text to the outtext.  |
-|**PHSDATA colName intext** | Create a SDATA type of collection with name colName with the collection names found in the intext.  |
-|**PHVSDATA colName intext** | Similar to PHSDATA but it is collection all the identifiers are used.|
-| **words(s,1)** | Function, counts the number of words in a string s that are at least 1 character long. if the input string is empty returns 0, if the minWordSize is less than 1 it is set to 1. The word delimiters are space, tab, newline and carriage-return. Consequent delimiters are treated as one. |
-
+> For further technical details and syntax about placeholder, format specifiers and text templating managment statements and functions  *see chapter* ["Language Reference Text Replacer Library"](Language-Reference-‐-Text-Replacer-Library)
 
 ---
 ### Stack Library.
