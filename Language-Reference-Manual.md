@@ -24,6 +24,7 @@ In this manual you can find the following chapters
     6\. [Text (Placeholder) Replacer](Language-Reference-‐-Text-Replacer-Library) 
 
     7\. Stack Library
+    8\. [Artificial intelligence (AI) Chat Library](Language-Reference-‐-AI-Chat-Library)
 
 12.  Handlers
 13.  [Error Messages](Language-Reference,-Error-Messages)
@@ -357,6 +358,13 @@ Stack functionality is provided and the stack can hold values by pushing a varia
 It is provided by the Library **FBasicStack**
 
 > For further technical details and sytax about stack managment statements and functions  *see chapter* ["Language Reference Stack Library"](Language-Reference-Stack-Library)
+
+---
+### AI Chat Library
+
+The AI Chat Library enables seamless integration with AI providers for conversational and generative tasks. It supports session management, dynamic provider switching, and prompt-response workflows.   It is provided by the Library **FBasicAIChat**
+
+> For further technical details and syntax about placeholder, format specifiers and text templating managment statements and functions  *see chapter* ["Language Reference AI Chat Library"](Language-Reference-‐-AI-Chat-Library)
 
 ---
 
