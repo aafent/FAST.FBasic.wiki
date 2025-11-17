@@ -21,10 +21,12 @@ In this manual you can find the following chapters
     3\. Date and Time functions   
     4\. [SQL Data provider (see Language Reference Collections)](Language-Reference-Collections)  
     5\. Events triggering  
-    6\. [Text (Placeholder) Replacer](Language-Reference-‐-Text-Replacer-Library) 
+    6\. [Text (Placeholder) Replacer](Language-Reference-‐-Text-Replacer-Library)
 
     7\. Stack Library
+
     8\. [Artificial intelligence (AI) Chat Library](Language-Reference-‐-AI-Chat-Library)
+
 
 12.  Handlers
 13.  [Error Messages](Language-Reference,-Error-Messages)
