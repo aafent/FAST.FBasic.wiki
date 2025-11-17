@@ -26,6 +26,8 @@ The FBASIC AI Chat Library enables seamless integration with AI providers for co
   AIPROVIDER provider_name, OPENAI|CLAUDE|GEMINI|HUGGINGFACE|TEST, *|model
   ```
 
+**Note:** The `TEST` provider is a fake provider that returns predefined texts. It is used for test/development purposes to avoid unwanted token sent. 
+
 - **Usage:**
   - `provider_name`: User-defined identifier for the provider.
   - `<type>`: Selects from supported AI services.
