@@ -35,6 +35,16 @@ This library caters to developers and domain experts who need to build applicati
 
 ## Text Replacer Statements
 
+Placeholder Replacer implements the low level functionality is necessary to substitute placeholders in a string with value of identifiers (variables or collections).   It is provided by the Library **FBasicTextReplacer**
+
+Available statements are:
+|Statement|Description|
+|:---|:---|
+|**PHGOSUB variable \[ELSE label\]**|variable contains as value a label to GOSUB to, if the label does not exists, then the flow will GOSUB to the ELSE label.  |
+|**PHREPLACE intext outtext** | Perform a text replace to the intext giving the replaced text to the outtext.  |
+|**PHSDATA colName intext** | Create a SDATA type of collection with name colName with the collection names found in the intext.  |
+|**PHVSDATA colName intext** | Similar to PHSDATA but it is collection all the identifiers are used.|
+| **words(s,1)** | Function, counts the number of words in a string s that are at least 1 character long. if the input string is empty returns 0, if the minWordSize is less than 1 it is set to 1. The word delimiters are space, tab, newline and carriage-return. Consequent delimiters are treated as one. |
 
 
 ### PHGOSUB
