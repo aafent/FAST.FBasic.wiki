@@ -23,7 +23,7 @@ The FBASIC AI Chat Library enables seamless integration with AI providers for co
 - **Syntax:**
 
   ```basic
-  AIPROVIDER provider_name, OPENAI|CLAUDE|GEMINI|HUGGINGFACE|TEST, *|model
+  AIPROVIDER provider_name, OPENAI|CLAUDE|GEMINI|HUGGINGFACE|DEEPSEEK|TEST, *|model
   ```
 
 **Note:** The `TEST` provider is a fake provider that returns predefined texts. It is used for test/development purposes to avoid unwanted token sent. 
@@ -157,6 +157,7 @@ Moreover, many providers use a token-based billing system where each prompt sent
 | Gemini        | [https://makersuite.google.com/app/apikey](https://makersuite.google.com/app/apikey) |
 | Claude        | [https://console.anthropic.com/](https://console.anthropic.com/)               |
 | Hugging Face  | [https://huggingface.co/settings/profile](https://huggingface.co/settings/profile) |
+| DeekSeek      | [https://platform.deepseek.com/api_keys](https://platform.deepseek.com/api_keys) |
 
 *Important: Replace the placeholder (For interactive console program, appsettings.json) API keys with your actual keys from the above provider pages.*
 
