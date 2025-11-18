@@ -6,6 +6,7 @@ FBasic syntax **represents the fundamental rules of a programming language**. Wi
 
 In this manual you can find the following chapters
 
+1. All the Statements 
 1. Flow Control Statements
 1. Loops
 1. Statements
@@ -33,6 +34,49 @@ In this manual you can find the following chapters
 12.  Handlers
 13.  [Error Messages](Language-Reference,-Error-Messages)
 ---
+
+## All the Statements
+
+Here is the markdown table listing the FBasic statements, their descriptions, classifications, and the libraries they belong to, sorted alphabetically by the statement name:
+
+| Statement     | Description                                                                                          | Classification     | Library          |
+|---------------|--------------------------------------------------------------------------------------------------|--------------------|------------------|
+| AIPROVIDER    | Sets up an AI provider with the selected type and model; use * for the provider's default.  | AI Integration | FBasicAIChat |
+| AISESSION     | Initializes an AI chat session tied to a provider, using a given system prompt for context. | AI Integration | FBasicAIChat |
+| AIPROMPT      | Sends a prompt to the session and stores the AI's response in a variable for later use.     | AI Integration | FBasicAIChat |
+| AISETPROVIDER | Changes the provider used for an existing AI chat session.                                  | AI Integration | FBasicAIChat |
+| DTDIM         | Defines a Decision Table structure for rule-based logic.                                    | Rule Engine        | DecisionTables   |
+| DTFIND        | Searches a Decision Table based on key values, retrieving matched data.                     | Rule Engine        | DecisionTables   |
+| DTMAPPER      | Alters the mapping behavior of Decision Table lookups.                                      | Rule Engine        | DecisionTables   |
+| DTROW         | Adds a row entry to an existing Decision Table.                                             | Rule Engine        | DecisionTables   |
+| ERROR         | Raises a runtime error halting program execution with a message.                            | Event Handling     | Events           |
+| CALL          | Executes a system command or script from within the FBasic program.                         | System Control     | Core             |         
+| CHAIN         | Includes a system command or script from within the FBasic program.                         | System Control     | Core             |        
+| FOREACH       | Loops through all rows in a data cursor or collection.                                      | Loop Control       | Collections      |
+| GOTO          | Jumps to a labeled statement to change flow of control unconditionally.                     | Flow Control       | Core             |
+| GOSUB         | Jumps to a subroutine label, allowing a later RETURN to return control.                     | Flow Control       | Core             |
+| IF            | Branches program flow based on a boolean condition, with optional ELSE clause.              | Flow Control       | Core             |
+| INPUT         | Pauses execution to receive input from the user via the keyboard or standard input device.  | I/O                | Core             |
+| JSON          | Serializes or deserializes data to and from JSON strings.                                   | Data Manipulation  | Json             |
+| MEMSTREAM     | Defines an in-memory data stream for temporary data storage.                                | I/O                | Streams          |
+| PRINT         | Sends output data to the console or screen.                                                 | I/O                | Core             |
+| PUSH          | Pushes a value onto the global stack for later retrieval.                                   | Data Structure     | Stack            |
+| POP           | Retrieves and removes the top value from the global stack.                                  | Data Structure     | Stack            |
+| RAISEEVENT    | Triggers a custom event that may have pre-defined handlers.                                 | Event Handling     | Events           |
+| RETURN        | Returns control from a GOSUB subroutine to the calling location.                            | Flow Control       | Core             |
+| SCOPY         | Copies data streams from one source to another.                                             | I/O                | Streams          |
+| STACKPEEK     | Retrieves the current top value on the stack without removing it.                           | Data Structure     | Stack            |
+| WORDAPPEND    | Appends a block or section to a Word document.                                              | Document Template  | Templating       |
+| WORDAPPENDROW | Duplicates a row within a Word document template for dynamic content generation.            | Document Template  | Templating       |
+| WORDEXTRACTBODY | Extracts the full text content from a Word document.                                      | Document Template  | Templating       |
+| WORDEXTRACTPART | Extracts a section of text from a Word document specified by markers.                     | Document Template  | Templating       |
+| WORDDELETEPART | Removes a marked part from a Word document.                                                | Document Template  | Templating       |
+| WORDDELETEROW | Removes a specified row from a Word document template.                                      | Document Template  | Templating       |
+| WORDREPALCEBODY | Replaces placeholder text in the Word document body with specified content.               | Document Template  | Templating       |
+
+
+
+
 
 ### Flow Control
 
