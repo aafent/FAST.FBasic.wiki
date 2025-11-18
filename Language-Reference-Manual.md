@@ -40,7 +40,7 @@ In this manual you can find the following chapters
 Here is the markdown table listing the FBasic statements, their descriptions, classifications, and the libraries they belong to, sorted alphabetically by the statement name:
 
 | Statement     | Description                                                                                          | Classification     | Library          |
-|---------------|--------------------------------------------------------------------------------------------------|--------------------|------------------|
+|---------------|---------------------------------------------------------------------------------------------|--------------------|------------------|
 | AIPROVIDER    | Sets up an AI provider with the selected type and model; use * for the provider's default.  | AI Integration | FBasicAIChat |
 | AISESSION     | Initializes an AI chat session tied to a provider, using a given system prompt for context. | AI Integration | FBasicAIChat |
 | AIPROMPT      | Sends a prompt to the session and stores the AI's response in a variable for later use.     | AI Integration | FBasicAIChat |
@@ -68,11 +68,21 @@ Here is the markdown table listing the FBasic statements, their descriptions, cl
 | STACKPEEK     | Retrieves the current top value on the stack without removing it.                           | Data Structure     | Stack            |
 | WORDAPPEND    | Appends a block or section to a Word document.                                              | Document Template  | Templating       |
 | WORDAPPENDROW | Duplicates a row within a Word document template for dynamic content generation.            | Document Template  | Templating       |
-| WORDEXTRACTBODY | Extracts the full text content from a Word document.                                      | Document Template  | Templating       |
-| WORDEXTRACTPART | Extracts a section of text from a Word document specified by markers.                     | Document Template  | Templating       |
-| WORDDELETEPART | Removes a marked part from a Word document.                                                | Document Template  | Templating       |
+| WORDEXTRACTBODY| Extracts the full text content from a Word document.                                      | Document Template  | Templating       |
+| WORDEXTRACTPART| Extracts a section of text from a Word document specified by markers.                     | Document Template  | Templating       |
+| WORDDELETEPART| Removes a marked part from a Word document.                                                | Document Template  | Templating       |
 | WORDDELETEROW | Removes a specified row from a Word document template.                                      | Document Template  | Templating       |
-| WORDREPALCEBODY | Replaces placeholder text in the Word document body with specified content.               | Document Template  | Templating       |
+| WORDREPALCEBODY| Replaces placeholder text in the Word document body with specified content.               | Document Template  | Templating       |
+| JSON          | Used to serialize and deserialize instances of objects to and from string variables in JSON format. It supports specifiers including FROM, TO, DYNAMIC FROM, and DYNAMIC TO to control serialization and deserialization behavior. | Data Manipulation | Json    | 
+| PHVSDATA  | Creates an array with placeholders for document templating, used for text replacement in documents. | Templating     | TextReplacer |
+| CURSOR      | Declares a SQL cursor with a data retrieval command (usually a SELECT statement).                    | Data Access      | FBasicSQLDataAdapter |
+| RETRIEVE    | Retrieves rows using a SQL data retrieval statement into a collection (array), supports NEW or APPEND modes. | Data Access      | FBasicSQLDataAdapter |
+| RESET       | Resets a collection cursor to the first item.                                                        | Cursor Control   | FBasicSQLDataAdapter |
+| FETCH       | Fetches the next row of a collection (used in manual fetch loops).                                   | Cursor Control   | FBasicSQLDataAdapter |
+| FOREACH     | Loops through each row of a collection/cursor automatically fetching each in sequence.              | Loop Control     | FBasicSQLDataAdapter |
+| ENDFOREACH  | Ends a FOREACH loop, triggering fetch for the next row and looping again.                            | Loop Control     | FBasicSQLDataAdapter |
+| EOD         | Checks if the cursor/collection has reached the end (End Of Data).                                  | Cursor Control   | FBasicSQLDataAdapter |
+
 
 
 
