@@ -12,7 +12,8 @@ In today’s rapidly evolving digital landscape, enterprises are confronted with
 
 * [Bussiness Case: European Retail Bank Credit Scoring Card](Bussiness-Case-‐-European-Retail-Bank-Credit-Scoring-Card)
 * [Bussiness Case: MS-Word with List of Customers](Bussiness-Case-‐-MS‐Word-with-List-of-Customers)  
-* [Case Study: The AI Social Dynamic Experiment, DeepSeek meets Gemini](Case-Study-‐-The-AI-Social-Dynamics-Experiment:-DeepSeek-Meets-Gemini)  
+* [Case Study: The AI Social Dynamics Experiment-DeepSeek Meets Gemini](Case-Study-‐-The-AI-Social-Dynamics-Experiment-DeepSeek-Meets-Gemini)
+
 
 ### Technical Documents 
 Technical documentation is the blueprint for understanding and utilizing any complex system, and a programming language is no exception. This chapter serves as your guide to exploring FBASIC beyond its basic syntax. We'll delve into technical articles designed to illuminate the language's nuances and advanced features.   Our primary focus is on how FBASIC can be effectively embedded into diverse applications. Mastering this aspect is crucial for developers seeking to leverage FBASIC's power for specialized, integrated functionality. Prepare to enhance your programming toolkit with a comprehensive understanding of FBASIC's deeper capabilities and practical application within larger systems.
