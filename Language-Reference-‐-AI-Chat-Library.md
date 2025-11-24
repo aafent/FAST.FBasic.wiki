@@ -10,7 +10,7 @@ The FBASIC AI Chat Library enables seamless integration with AI providers for co
 
 | Statement Name | Syntax | Description |
 |---|---|---|
-| AIPROVIDER | AIPROVIDER provider_name, OPENAI\|CLAUDE\|GEMINI\|HUGGINGFACE\|TEST, *\|model | Sets up an AI provider with the selected type and model; use * for the provider's default. |
+| AIPROVIDER | AIPROVIDER provider_name, OPENAI\|CLAUDE\|GEMINI\|HUGGINGFACE\|DEEPSEEK\|TEST, *\|model | Sets up an AI provider with the selected type and model; use * for the provider's default. |
 | AISESSION | AISESSION session_name, provider_name, system_prompt | Initializes an AI chat session tied to a provider, using a given system prompt for context. |
 | AIPROMPT | AIPROMPT session_name, variable_response, prompt | Sends a prompt to the session and stores the AI's response in a variable for later use. |
 | AISETPROVIDER | AISETPROVIDER session_name, provider_name | Changes the provider used for an existing AI chat session. |
