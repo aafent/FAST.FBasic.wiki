@@ -50,6 +50,7 @@ Here is the markdown table listing the FBasic statements, their descriptions, cl
 | DTMAPPER      | Alters the mapping behavior of Decision Table lookups.                                      | Rule Engine        | DecisionTables   |
 | DTROW         | Adds a row entry to an existing Decision Table.                                             | Rule Engine        | DecisionTables   |
 | ERROR         | Raises a runtime error halting program execution with a message.                            | Event Handling     | Events           |
+| EVAL          | Runs a program code that is stored in a variable in the same execution session.             | System Control     | Core             |        
 | CALL          | Executes a system command or script from within the FBasic program.                         | System Control     | Core             |         
 | CHAIN         | Includes a system command or script from within the FBasic program.                         | System Control     | Core             |        
 | FOREACH       | Loops through all rows in a data cursor or collection.                                      | Loop Control       | Collections      |
@@ -95,6 +96,7 @@ Here is the markdown table listing the FBasic statements, their descriptions, cl
 *   [GOSUB … RETURN](Language-Reference,-Flow-Control-GOSUB-Statement)
 *   CALL
 *   CHAIN
+*   EVAL
 *   HALT or END
 *   RESULT
 
