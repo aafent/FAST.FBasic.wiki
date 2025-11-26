@@ -7,7 +7,7 @@ FBasic syntax **represents the fundamental rules of a programming language**. Wi
 In this manual you can find the following chapters
 
 1. All the Statements 
-1. Flow Control Statements
+1. [Flow Control Statements](Language-reference:-Flow-Control-Statements) 
 1. Loops
 1. Statements
 1. Debugging
@@ -91,33 +91,9 @@ Here is the markdown table listing the FBasic statements, their descriptions, cl
 
 ### Flow Control
 
-*   [IF … THEN … ELSE … ENDIF](Language-Reference,-Flow-Control-IF-Statement)
-*   [GOTO](Language-Reference,-Flow-Control-GOTO-Statement)
-*   [GOSUB … RETURN](Language-Reference,-Flow-Control-GOSUB-Statement)
-*   CALL
-*   CHAIN
-*   EVAL
-*   HALT or END
-*   RESULT
+For the flow control statements see the [Language reference: Flow Control Statements](Language-reference:-Flow-Control-Statements) manual chapter. 
 
 
-#### Statement HALT or END, RESULT
-
-The command **HALT** or **END** ends the processing of the current program and lets the interpreter return to the caller.  Using the statement RESULT, the program can return a value to the caller. This value is available as value to the variable RESULTVALUE as well as a property to the execution result. The program can have several RESULT statements and the active value is the value specified by the last RESULT statement. The RESULTVALUE is a variable and can be used as any variable.
-
-_Example:_
-
-> ```basic
-> RESULT 0
-> If a > 10 Then
-> RESULT 3
-> Else
-> RESULT 456
-> EndIf
-> print RESULTVALUE
-> ```
-
-See more information about RESULT at [Chapter Identifiers - Special Purpose Variables - Variable RESULTVALUE](Language-Reference-‐-Identifiers)
 ### Loops
 
 *   FOR … TO … NEXT
