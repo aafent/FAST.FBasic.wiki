@@ -112,6 +112,9 @@ end
 
 RESULT is used to return a value from the current program to whoever called it. The value that you pass to RESULT is stored in a special variable named RESULTVALUE, and it also becomes part of the program’s execution result. You can use several RESULT statements in one program; the last one executed decides the final value. This is especially useful when a higher-level process runs many FBasic scripts and needs to know whether each script finished successfully or with some specific status code.
 
+See more information about RESULT at [Chapter Identifiers - Special Purpose Variables - Variable RESULTVALUE](Language-Reference-‐-Identifiers)
+
+
 Simple example:
 
 ```basic
