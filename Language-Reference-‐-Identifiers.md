@@ -146,7 +146,38 @@ Arrays hold multiple values of the same type, accessed using a numeric **index e
 | Array              | Assign |  [array.index2(index1)] | Assign a value to 2D `array` having `index1` (number or name) and `index` as second dimension index (number or variable. Attension to the sequence of the indexes first the 2nd the in parenthesis the 1st. | LET [A1.1(2)]=1234.34 or LET [A1.Col3(index)]="XX" |
 |                    | Get    | [array.index2(index1)]  | Same syntax of Assign | print [arr2.Name(selectedRow)] |
 
+
+### Array Example-1
+
+```basic
+REM Test program for Arrays
+REM
+
+coldim arr1, c1, c2
+let [arr1.c1(1)]="1,1"
+let [arr1.c2(1)]="1,2"
+
+let [arr1.c1(2)]="2,1"
+let [arr1.c2(2)]="2,2"
+
+let [arr1.c1(3)]="3,1"
+let [arr1.c2(3)]="3,2"
+
+let [arr1.c1(4)]="4,1"
+let [arr1.c2(4)]="4,2"
+
+foreach arr1
+   print [arr1.c1]+"  "+EOD("arr1")
+endforeach arr1
+print "EOD=" +EOD("arr1")
+
+Halt
+
+```
+
 ---
+
+
 
 ## Other Concepts 
 
