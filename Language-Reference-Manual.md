@@ -6,9 +6,9 @@ FBasic syntax **represents the fundamental rules of a programming language**. Wi
 
 In this manual you can find the following chapters
 
-1. All the Statements 
-1. [Flow Control Statements](Language-reference:-Flow-Control-Statements) 
-1. Loops
+1. All the Statements   
+1. [Flow Control Statements](Language-reference-‐-Flow-Control-Statements)   
+1. Loops   
 1. Statements
 1. Debugging
 1. Comments
@@ -91,7 +91,7 @@ Here is the markdown table listing the FBasic statements, their descriptions, cl
 
 ### Flow Control
 
-For the flow control statements see the [Language reference: Flow Control Statements](Language-reference:-Flow-Control-Statements) manual chapter. 
+For the flow control statements see the [Language reference: Flow Control Statements](Language-reference-‐-Flow-Control-Statements) manual chapter. 
 
 
 ### Loops
