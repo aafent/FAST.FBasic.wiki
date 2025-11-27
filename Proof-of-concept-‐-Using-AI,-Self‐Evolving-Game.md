@@ -334,11 +334,11 @@ RETURN
 
 
 ---
----
+
 
 ## The full code 
 
-> Find this program in Interactive Testing Console as `LifeAI.bas`
+> Find the latest revision of this program in Interactive Testing Console as `LifeAI.bas`
 
 ```basic
 rem  ============================================
