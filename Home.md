@@ -13,6 +13,7 @@ In today’s rapidly evolving digital landscape, enterprises are confronted with
 * [Bussiness Case: European Retail Bank Credit Scoring Card](Bussiness-Case-‐-European-Retail-Bank-Credit-Scoring-Card)
 * [Bussiness Case: MS-Word with List of Customers](Bussiness-Case-‐-MS‐Word-with-List-of-Customers)  
 * [Case Study: The AI Social Dynamics Experiment-DeepSeek Meets Gemini](Case-Study-‐-The-AI-Social-Dynamics-Experiment-DeepSeek-Meets-Gemini)
+* [Proof of concept ‐ Using AI, Self‐Evolving Game](Proof-of-concept-‐-Using-AI,-Self‐Evolving-Game)  
 
 
 ### Technical Documents 
