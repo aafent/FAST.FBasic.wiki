@@ -170,10 +170,101 @@ Generation 9
 > Change on the rules:
 > I changed the Game of Life to only count the two side neighbors (left and right) instead of all 8 surrounding cells. The new rules are: a live cell stays alive if it has exactly 1 or 2 live side neighbors, otherwise it dies (from isolation with 0 neighbors or overcrowding with more than 2). A dead cell becomes alive if it has exactly 2 live side neighbors. This creates a one-dimensional-like behavior where patterns propagate horizontally across rows, with each row evolving independently based only on left-right relationships. Cells can no longer be influenced by diagonal or vertical neighbors, fundamentally changing the dynamics from Conway's complex 2D patterns to simpler horizontal wave-like behaviors.
 
+**Generated Code**
+
+```basic
+
+let N = 16
+SREWIND GridStream
+STOS GridStream TO GridText
+let row = 0
+let col = 0
+let qRow = 0
+let qCol = 0
+let idx = 0
+let cellChar = "."
+let curCell = "."
+let sideNeighbors = 0
+let newChar = "."
+let NextText = ""
+
+For row = 1 To N
+For col = 1 To N
+
+qRow = row
+qCol = col
+GOSUB GetCell
+curCell = cellChar
+
+sideNeighbors = 0
+
+qRow = row
+qCol = col - 1
+GOSUB GetCell
+if cellChar = "@" Then
+   sideNeighbors = sideNeighbors + 1
+EndIf
+
+qRow = row
+qCol = col + 1
+GOSUB GetCell
+if cellChar = "@" Then
+   sideNeighbors = sideNeighbors + 1
+EndIf
+
+newChar = "."
+if curCell = "@" Then
+   if sideNeighbors = 1 Then
+      newChar = "@"
+   EndIf
+   
+   if sideNeighbors = 2 Then
+      newChar = "@"
+   EndIf
+ Else
+   if sideNeighbors = 2 Then
+      newChar = "@"
+   EndIf
+EndIf
+
+NextText = NextText + newChar
+Next col
+Next row
+
+SREWIND GridStream
+STOS GridStream FROM NextText
+RESULT 0
+END
+
+GetCell:
+if qRow < 1 Then
+   cellChar = "."
+   RETURN    
+EndIf    
+if qRow > N Then
+   cellChar = "."
+   RETURN
+EndIf    
+
+if qCol < 1 Then
+   cellChar = "."
+   RETURN    
+EndIf
+
+if qCol > N Then
+   cellChar = "."
+   RETURN
+EndIf
+
+idx = (qRow - 1) * N + qCol
+cellChar = mid(GridText, idx, 1)
+RETURN
+
+```
+
+
+
 ---
-
-
-
 ---
 
 ## The full code 
