@@ -18,6 +18,75 @@ Conway's **Game of Life** is an ideal platform for demonstrating **self-evolving
 
 ---
 
+## Diagram The Self-Evolving Game of Life Workflow
+
+This diagram illustrates the workflow of the **Proof of Concept** program, detailing how the simulation uses Artificial Intelligence (AI) to dynamically generate its own rules. The process is broken down into three main phases: AI Rule Generation, Initialization, and the continuous Simulation Loop.
+
+---
+
+### **1. AI Rule Generation**
+
+The program begins by gathering user input for the number of generations and a **Rule Suggestion**. This suggestion is passed to the AI component . The AI is prompted with the base **sample rules** and the user's idea, and in response, it **generates new FBASIC Rule Code** (`RuleProgram`). Crucially, the AI also provides an **Explanation of Changes** (`RuleChange`). Both the executable code and the human-readable explanation are saved for persistence.
+
+---
+
+### **2. Initialization and Loop Entry**
+
+Before the simulation starts, the program **Initializes a Random $16 \times 16$ Grid** with live and dead cells and sets the generation counter to zero.
+
+---
+
+### **3. The Simulation Loop**
+
+The core of the system is the **Simulation Loop**, which runs for the specified number of generations ($M$). In each generation:
+
+1.  The current **Grid State is Displayed**.
+2.  The grid data is prepared and **Stored in a Memory Stream**.
+3.  The program executes the AI-generated code using the command **`eval RuleProgram`**. This is the **self-evolving** action, where the program runs the dynamic rules created by the AI to calculate the next state.
+4.  The **Next Grid State is Retrieved** and used to **Update the Grid**.
+5.  The generation counter is incremented, and the loop repeats.
+
+Once the generations are complete, the program exits, printing the **AI's Final Rule Summary** to show the user exactly how the rules were changed during the PoC run.
+
+### **4. The Diagram**
+
+
+```mermaid
+
+graph TD
+    id1[Start Program Execution] --> id2{Input: Generations and AI Rule Prompt};
+
+    subgraph AI_RULE_GENERATION
+        direction TB
+        id2 -- Rule Suggestion --> id3[AI Prompted with Sample Rules];
+        id3 --> id4[AI Generates New FBASIC Rule Code];
+        id4 --> id5[AI Writes Rule Change Explanation];
+        id4 --> id6[Save Generated Rule Code lifeGame.rule];
+        id5 --> id7[Save Rule Change Text lifeGame.txt];
+    end
+
+    id8[Initialize Random 16x16 Grid] --> id9(Initialize Generation Counter: gen=0);
+
+    subgraph SIMULATION_LOOP
+        direction TB
+        id9 --> id10{Current Generation < M?};
+        id10 -- No --> id11[Simulation Finished];
+        id10 -- Yes --> id12[Display Grid State];
+        id12 --> id13[Store Current Grid in Memory Stream];
+        id13 --> id14[Execute AI Code eval RuleProgram];
+        id14 --> id15[Retrieve Next Grid State];
+        id15 --> id16[Update GameScreen];
+        id16 --> id17[Increment Generation];
+        id17 --> id10;
+    end
+
+    id11 --> id18[Print AI's Final Rule Summary];
+    id18 --> id19[End Program];
+
+```
+
+---
+
 ## Implementation 
 
 The scope of this program is to implement a **self-evolving version of Conway's Game of Life** on a fixed $16 \times 16$ grid, where the core rules for cell survival and birth are not static but are **dynamically generated and modified by an Artificial Intelligence (AI) model**.
