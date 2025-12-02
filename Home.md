@@ -10,10 +10,11 @@ In today’s rapidly evolving digital landscape, enterprises are confronted with
 
 ### Business Cases
 
-* [Bussiness Case: European Retail Bank Credit Scoring Card](Bussiness-Case-‐-European-Retail-Bank-Credit-Scoring-Card)
-* [Bussiness Case: MS-Word with List of Customers](Bussiness-Case-‐-MS‐Word-with-List-of-Customers)  
-* [Case Study: The AI Social Dynamics Experiment-DeepSeek Meets Gemini](Case-Study-‐-The-AI-Social-Dynamics-Experiment-DeepSeek-Meets-Gemini)
-* [Proof of concept ‐ Using AI, Self‐Evolving Game](Proof-of-concept-‐-Using-AI,-Self‐Evolving-Game)  
+* [Bussiness Case: European Retail Bank Credit Scoring Card](Bussiness-Case-‐-European-Retail-Bank-Credit-Scoring-Card) ![Decision](https://img.shields.io/badge/Decision-08ff00?style=plastic)   ![Banking](https://img.shields.io/badge/Banking-0025ff?style=plastic)    
+* [Bussiness Case: MS-Word with List of Customers](Bussiness-Case-‐-MS‐Word-with-List-of-Customers)  ![Templating](https://img.shields.io/badge/Templating-f500ff?style=plastic)  ![Banking](https://img.shields.io/badge/Banking-0025ff?style=plastic)   
+* [Case Study: The AI Social Dynamics Experiment-DeepSeek Meets Gemini](Case-Study-‐-The-AI-Social-Dynamics-Experiment-DeepSeek-Meets-Gemini) ![AI](https://img.shields.io/badge/AI-ff9a00?style=plastic)  
+* [Proof of concept ‐ Using AI, Self‐Evolving Game](Proof-of-concept-‐-Using-AI,-Self‐Evolving-Game)  ![AI](https://img.shields.io/badge/AI-ff9a00?style=plastic)  
+
 
 
 ### Technical Documents 
