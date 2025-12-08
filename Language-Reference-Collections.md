@@ -126,6 +126,8 @@ Each of the libraries offering Dynamic Data Collection functionallity, implement
 
 ### **Creation**
 
+Data retrival statements: 
+ 
 | Statement / Element | Purpose | Example |
 | :---- | :---- | :---- |
 | CURSOR collection, sql_statment | Declare a SQL cursor for a data retrival command (eg SELECT) | cursor DATA1, "select top 20 id,name from friends order by name" |
@@ -158,6 +160,43 @@ Cursor c1, "select top 20 id,name where type='S' from sysobjects order by name"
 
 
 **Note:** Functions and statements designed for **static collections** (e.g., `_SSET_`, `_ubound()`, `_SCI()`, `[collection.Item]`) **do not apply** to **dynamic collections**. Attempting to use them on dynamic collections may result in **unpredictable behavior** or **errors**.
+
+### **SQL Script execution**
+
+| Statement / Element   | Purpose | Example |
+| :-------------------- | :------ | :------ |
+| SQLEXEC     | Executes an SQL Script stored in a variable or value | SQLEXEC S1 | 
+
+SQLEXEC after execution set the following variables: 
+
+| Variable | Description |
+|:--- | :--- |
+| FOUND | has TRUE value if all executed well |
+| ROWSAFFECTED | the number of rows affected with the last command in the SQLEXEC statement that executed |
+
+```basic
+REM SQL Script
+REM 
+
+'sqlexec "CREATE TABLE IF NOT EXISTS mytable (num1 integer not null)"
+'sqlexec "delete from mytable"
+'sqlexec "insert into mytable (num1) values (10)"
+
+block sql1
+  CREATE TABLE IF Not EXISTS mytable (num1 integer Not null);
+  delete from mytable;
+  insert into mytable (num1) values (10);
+endblock
+sqlexec sql1
+
+RETRIEVE tbl, NEW, 1, "Select num1 from mytable"
+print "Data Result: ";
+print [tbl.num1]
+
+halt
+
+```
+
 
 ---
 
