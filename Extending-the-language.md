@@ -118,7 +118,7 @@ There are seven (7) steps to add a new statement to the FBASIC Core interpreter 
     _void MYSTATEMENT(){}_  
     to code how the statement works.
 3.  Edit **Token.cs** (`Project: FAST.FBasic.LibraryToolkit`) and add a new value to enumeration: _Token_
-4.  Edt **Lexer.cs** find the _GetToken()_ and add a _CASE_ to the long _SWITCH_ converting the _MYSTATEMENT_ to token.
+4.  Edt **Lexer\_GetToken** find the _GetToken()_ and add a _CASE_ to the long _SWITCH_ converting the _MYSTATEMENT_ to token.
 5.  In the **InterpreterHelper.cs**  (`Project: FAST.FBasic.LibraryToolkit`) find the _isStatement()_ and add _CASE_ to the _SWITCH_ if the added token is statement.
 6.  Edit code file  **Interpreter\_BuildStatement** and at method _BuildStatement()_ add a _CASE_ to the long _SWITCH_ to map the Token with the implementing method
 7.  Add entry for the new statement to **FBasicManual.md** or to Any other **Documentation Page**, to replease news, to wiki and update any further documentation.
