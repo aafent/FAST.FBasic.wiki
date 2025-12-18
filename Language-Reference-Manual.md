@@ -67,6 +67,7 @@ Here is the markdown table listing the FBasic statements, their descriptions, cl
 | RETURN        | Returns control from a GOSUB subroutine to the calling location.                            | Flow Control       | Core             |
 | SCOPY         | Copies data streams from one source to another.                                             | I/O                | Streams          |
 | STACKPEEK     | Retrieves the current top value on the stack without removing it.                           | Data Structure     | Stack            |
+| WAIT          | Dealy (sync and async) for a specific number of milliseconds                                |                    | Core             |
 | WORDAPPEND    | Appends a block or section to a Word document.                                              | Document Template  | Templating       |
 | WORDAPPENDROW | Duplicates a row within a Word document template for dynamic content generation.            | Document Template  | Templating       |
 | WORDEXTRACTBODY| Extracts the full text content from a Word document.                                      | Document Template  | Templating       |
@@ -123,6 +124,7 @@ _Example:_
 *   PRINT
 *   INPUT
 *   RINPUT
+*   WAIT
 
 #### Statement LET
 
@@ -170,6 +172,18 @@ _example:_
 > print s
 > End
 > ```
+
+#### Statement WAIT
+
+Used to delay the execution for specific milliseconds. This statement has different implementation code for sync and for async executions.  
+Usage: WAIT variable|value   
+
+_example:_
+
+> ```basic
+> WAIT 2000
+> ```
+
 
 ### Debug
 
@@ -365,8 +379,6 @@ Libraries are add-ons to the main FBASIC Interpreter that provide **functions**,
 | Word Templating | Used for advnaced Word templating. To use it install the nuget package `FAST.FBasicTemplatingLibrary` and then add the library `FBasicTemplatingLibrary` | 
 
 
-
----
 
 ---
 
